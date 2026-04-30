@@ -1,0 +1,414 @@
+Polars Descriptive Statistics
+Dataset: 2024_fb_posts_president_scored_anon.csv
+
+Dataset-Level Analysis
+======================
+Total rows: 19009
+Total columns: 56
+
+Data Types
+Facebook_Id: String
+post_id: String
+Page Category: String
+Page Admin Top Country: String
+Post Created: String
+Post Created Date: String
+Post Created Time: String
+Type: String
+Total Interactions: String
+Likes: Int64
+Comments: Int64
+Shares: Int64
+Love: Int64
+Wow: Int64
+Haha: Int64
+Sad: Int64
+Angry: Int64
+Care: Int64
+Video Share Status: String
+Is Video Owner?: String
+Post Views: Float64
+Total Views: Float64
+Total Views For All Crossposts: Float64
+Video Length: String
+Sponsor Id: String
+Sponsor Name: String
+Sponsor Category: String
+Overperforming Score: Float64
+illuminating_scored_messageelection_integrity_Truth_illuminating: String
+advocacy_msg_type_illuminating: Int64
+issue_msg_type_illuminating: Int64
+attack_msg_type_illuminating: Int64
+image_msg_type_illuminating: Int64
+cta_msg_type_illuminating: Int64
+engagement_cta_subtype_illuminating: Int64
+fundraising_cta_subtype_illuminating: Int64
+voting_cta_subtype_illuminating: Int64
+covid_topic_illuminating: Int64
+economy_topic_illuminating: Int64
+education_topic_illuminating: Int64
+environment_topic_illuminating: Int64
+foreign_policy_topic_illuminating: Int64
+governance_topic_illuminating: Int64
+health_topic_illuminating: Int64
+immigration_topic_illuminating: Int64
+lgbtq_issues_topic_illuminating: Int64
+military_topic_illuminating: Int64
+race_and_ethnicity_topic_illuminating: Int64
+safety_topic_illuminating: Int64
+social_and_cultural_topic_illuminating: Int64
+technology_and_privacy_topic_illuminating: Int64
+womens_issue_topic_illuminating: Int64
+incivility_illuminating: Int64
+scam_illuminating: Float64
+freefair_illuminating: Int64
+fraud_illuminating: Int64
+
+Missing Values
+Facebook_Id: 0 (0.00%)
+post_id: 0 (0.00%)
+Page Category: 2472 (13.00%)
+Page Admin Top Country: 2729 (14.36%)
+Post Created: 0 (0.00%)
+Post Created Date: 0 (0.00%)
+Post Created Time: 0 (0.00%)
+Type: 2465 (12.97%)
+Total Interactions: 0 (0.00%)
+Likes: 0 (0.00%)
+Comments: 0 (0.00%)
+Shares: 0 (0.00%)
+Love: 0 (0.00%)
+Wow: 0 (0.00%)
+Haha: 0 (0.00%)
+Sad: 0 (0.00%)
+Angry: 0 (0.00%)
+Care: 0 (0.00%)
+Video Share Status: 15738 (82.79%)
+Is Video Owner?: 2465 (12.97%)
+Post Views: 2465 (12.97%)
+Total Views: 2465 (12.97%)
+Total Views For All Crossposts: 2465 (12.97%)
+Video Length: 15738 (82.79%)
+Sponsor Id: 19009 (100.00%)
+Sponsor Name: 19009 (100.00%)
+Sponsor Category: 19009 (100.00%)
+Overperforming Score: 2465 (12.97%)
+illuminating_scored_messageelection_integrity_Truth_illuminating: 19009 (100.00%)
+advocacy_msg_type_illuminating: 0 (0.00%)
+issue_msg_type_illuminating: 0 (0.00%)
+attack_msg_type_illuminating: 0 (0.00%)
+image_msg_type_illuminating: 0 (0.00%)
+cta_msg_type_illuminating: 0 (0.00%)
+engagement_cta_subtype_illuminating: 0 (0.00%)
+fundraising_cta_subtype_illuminating: 0 (0.00%)
+voting_cta_subtype_illuminating: 0 (0.00%)
+covid_topic_illuminating: 0 (0.00%)
+economy_topic_illuminating: 0 (0.00%)
+education_topic_illuminating: 0 (0.00%)
+environment_topic_illuminating: 0 (0.00%)
+foreign_policy_topic_illuminating: 0 (0.00%)
+governance_topic_illuminating: 0 (0.00%)
+health_topic_illuminating: 0 (0.00%)
+immigration_topic_illuminating: 0 (0.00%)
+lgbtq_issues_topic_illuminating: 0 (0.00%)
+military_topic_illuminating: 0 (0.00%)
+race_and_ethnicity_topic_illuminating: 0 (0.00%)
+safety_topic_illuminating: 0 (0.00%)
+social_and_cultural_topic_illuminating: 0 (0.00%)
+technology_and_privacy_topic_illuminating: 0 (0.00%)
+womens_issue_topic_illuminating: 0 (0.00%)
+incivility_illuminating: 0 (0.00%)
+scam_illuminating: 949 (4.99%)
+freefair_illuminating: 0 (0.00%)
+fraud_illuminating: 0 (0.00%)
+
+Numeric Summary
+shape: (9, 41)
+┌────────────┬──────────────┬─────────────┬─────────────┬───┬─────────────────────────┬───────────────────┬───────────────────────┬────────────────────┐
+│ statistic  ┆ Likes        ┆ Comments    ┆ Shares      ┆ … ┆ incivility_illuminating ┆ scam_illuminating ┆ freefair_illuminating ┆ fraud_illuminating │
+│ ---        ┆ ---          ┆ ---         ┆ ---         ┆   ┆ ---                     ┆ ---               ┆ ---                   ┆ ---                │
+│ str        ┆ f64          ┆ f64         ┆ f64         ┆   ┆ f64                     ┆ f64               ┆ f64                   ┆ f64                │
+╞════════════╪══════════════╪═════════════╪═════════════╪═══╪═════════════════════════╪═══════════════════╪═══════════════════════╪════════════════════╡
+│ count      ┆ 19009.0      ┆ 19009.0     ┆ 19009.0     ┆ … ┆ 19009.0                 ┆ 18060.0           ┆ 19009.0               ┆ 19009.0            │
+│ null_count ┆ 0.0          ┆ 0.0         ┆ 0.0         ┆ … ┆ 0.0                     ┆ 949.0             ┆ 0.0                   ┆ 0.0                │
+│ mean       ┆ 2377.695407  ┆ 901.583197  ┆ 320.538955  ┆ … ┆ 0.127887                ┆ 0.02021           ┆ 0.002841              ┆ 0.008627           │
+│ std        ┆ 11253.469669 ┆ 3681.980096 ┆ 1722.159879 ┆ … ┆ 0.333972                ┆ 0.140723          ┆ 0.053224              ┆ 0.092485           │
+│ min        ┆ 0.0          ┆ 0.0         ┆ 0.0         ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ 25%        ┆ 31.0         ┆ 8.0         ┆ 3.0         ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ 50%        ┆ 139.0        ┆ 48.0        ┆ 21.0        ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ 75%        ┆ 738.0        ┆ 354.0       ┆ 102.0       ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ max        ┆ 351979.0     ┆ 93872.0     ┆ 76150.0     ┆ … ┆ 1.0                     ┆ 1.0               ┆ 1.0                   ┆ 1.0                │
+└────────────┴──────────────┴─────────────┴─────────────┴───┴─────────────────────────┴───────────────────┴───────────────────────┴────────────────────┘
+
+Categorical Details
+
+Column: Facebook_Id
+Count: 19009
+Unique values: 21
+Mode: 32fc18da91029ff09bf74fe9887eace6b5d2145809d583f696e344530508b064 (9013)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬──────┐
+│ Facebook_Id                     ┆ len  │
+│ ---                             ┆ ---  │
+│ str                             ┆ u32  │
+╞═════════════════════════════════╪══════╡
+│ 32fc18da91029ff09bf74fe9887eac… ┆ 9013 │
+│ bfe51c6ac2cab17ba5c85883e76f61… ┆ 1431 │
+│ ac24f31c4d4b3d5555065fa9558bdc… ┆ 1231 │
+│ 7f5731ac8e6959576e781064b5fa76… ┆ 1158 │
+│ a3fa0d15dd83b910295d0b17f9d341… ┆ 1074 │
+└─────────────────────────────────┴──────┘
+
+Column: post_id
+Count: 19009
+Unique values: 19009
+Mode: 8408f8871b68b4044e6f4cd413c2c597977a2d6b21921854cd163ada5c322253 (1)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬─────┐
+│ post_id                         ┆ len │
+│ ---                             ┆ --- │
+│ str                             ┆ u32 │
+╞═════════════════════════════════╪═════╡
+│ 8408f8871b68b4044e6f4cd413c2c5… ┆ 1   │
+│ 2da9bd109cac764b1ad2c494a48407… ┆ 1   │
+│ dd4db94827c741af6a85f02e2d44a2… ┆ 1   │
+│ df7f6512575532dff63d5244ee6fbe… ┆ 1   │
+│ d2a41e92e71d2bf10008f36cfd5f00… ┆ 1   │
+└─────────────────────────────────┴─────┘
+
+Column: Page Category
+Count: 16537
+Unique values: 7
+Mode: PERSON (9453)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────┬──────┐
+│ Page Category       ┆ len  │
+│ ---                 ┆ ---  │
+│ str                 ┆ u32  │
+╞═════════════════════╪══════╡
+│ PERSON              ┆ 9453 │
+│ ACTOR               ┆ 3304 │
+│ POLITICIAN          ┆ 2595 │
+│ null                ┆ 2472 │
+│ POLITICAL_CANDIDATE ┆ 1161 │
+└─────────────────────┴──────┘
+
+Column: Page Admin Top Country
+Count: 16280
+Unique values: 2
+Mode: US (16280)
+Top 5 values:
+shape: (2, 2)
+┌────────────────────────┬───────┐
+│ Page Admin Top Country ┆ len   │
+│ ---                    ┆ ---   │
+│ str                    ┆ u32   │
+╞════════════════════════╪═══════╡
+│ US                     ┆ 16280 │
+│ null                   ┆ 2729  │
+└────────────────────────┴───────┘
+
+Column: Post Created
+Count: 19009
+Unique values: 18951
+Mode: 2024-10-31T15:10:44.000Z (2)
+Top 5 values:
+shape: (5, 2)
+┌──────────────────────────┬─────┐
+│ Post Created             ┆ len │
+│ ---                      ┆ --- │
+│ str                      ┆ u32 │
+╞══════════════════════════╪═════╡
+│ 2024-10-31T15:10:44.000Z ┆ 2   │
+│ 2024-10-31T17:47:02.000Z ┆ 2   │
+│ 2024-04-13 08:00:09 EDT  ┆ 2   │
+│ 2024-10-31T14:03:26.000Z ┆ 2   │
+│ 2024-10-30T15:21:40.000Z ┆ 2   │
+└──────────────────────────┴─────┘
+
+Column: Post Created Date
+Count: 19009
+Unique values: 425
+Mode: 2024-10-31 (103)
+Top 5 values:
+shape: (5, 2)
+┌───────────────────┬─────┐
+│ Post Created Date ┆ len │
+│ ---               ┆ --- │
+│ str               ┆ u32 │
+╞═══════════════════╪═════╡
+│ 2024-10-31        ┆ 103 │
+│ 2024-01-10        ┆ 102 │
+│ 2024-01-15        ┆ 96  │
+│ 2024-01-06        ┆ 95  │
+│ 2024-10-30        ┆ 94  │
+└───────────────────┴─────┘
+
+Column: Post Created Time
+Count: 19009
+Unique values: 16102
+Mode: 19:42:00 (7)
+Top 5 values:
+shape: (5, 2)
+┌───────────────────┬─────┐
+│ Post Created Time ┆ len │
+│ ---               ┆ --- │
+│ str               ┆ u32 │
+╞═══════════════════╪═════╡
+│ 19:42:00          ┆ 7   │
+│ 17:30:01          ┆ 7   │
+│ 15:40:00          ┆ 6   │
+│ 12:00:16          ┆ 6   │
+│ 19:30:02          ┆ 6   │
+└───────────────────┴─────┘
+
+Column: Type
+Count: 16544
+Unique values: 10
+Mode: Link (7404)
+Top 5 values:
+shape: (5, 2)
+┌──────────────┬──────┐
+│ Type         ┆ len  │
+│ ---          ┆ ---  │
+│ str          ┆ u32  │
+╞══════════════╪══════╡
+│ Link         ┆ 7404 │
+│ Photo        ┆ 3820 │
+│ Native Video ┆ 2931 │
+│ null         ┆ 2465 │
+│ Status       ┆ 1387 │
+└──────────────┴──────┘
+
+Column: Total Interactions
+Count: 19009
+Unique values: 5665
+Mode: 15 (115)
+Top 5 values:
+shape: (5, 2)
+┌────────────────────┬─────┐
+│ Total Interactions ┆ len │
+│ ---                ┆ --- │
+│ str                ┆ u32 │
+╞════════════════════╪═════╡
+│ 15                 ┆ 115 │
+│ 23                 ┆ 115 │
+│ 36                 ┆ 113 │
+│ 26                 ┆ 113 │
+│ 19                 ┆ 111 │
+└────────────────────┴─────┘
+
+Column: Video Share Status
+Count: 3271
+Unique values: 4
+Mode: None (15738)
+Top 5 values:
+shape: (4, 2)
+┌────────────────────┬───────┐
+│ Video Share Status ┆ len   │
+│ ---                ┆ ---   │
+│ str                ┆ u32   │
+╞════════════════════╪═══════╡
+│ null               ┆ 15738 │
+│ owned              ┆ 3100  │
+│ share              ┆ 99    │
+│ crosspost          ┆ 72    │
+└────────────────────┴───────┘
+
+Column: Is Video Owner?
+Count: 16544
+Unique values: 4
+Mode: - (13280)
+Top 5 values:
+shape: (4, 2)
+┌─────────────────┬───────┐
+│ Is Video Owner? ┆ len   │
+│ ---             ┆ ---   │
+│ str             ┆ u32   │
+╞═════════════════╪═══════╡
+│ -               ┆ 13280 │
+│ Yes             ┆ 3181  │
+│ null            ┆ 2465  │
+│ No              ┆ 83    │
+└─────────────────┴───────┘
+
+Column: Video Length
+Count: 3271
+Unique values: 775
+Mode: None (15738)
+Top 5 values:
+shape: (5, 2)
+┌──────────────┬───────┐
+│ Video Length ┆ len   │
+│ ---          ┆ ---   │
+│ str          ┆ u32   │
+╞══════════════╪═══════╡
+│ null         ┆ 15738 │
+│ 00:00:30     ┆ 83    │
+│ 00:01:00     ┆ 50    │
+│ 00:00:59     ┆ 37    │
+│ 00:00:37     ┆ 33    │
+└──────────────┴───────┘
+
+Column: Sponsor Id
+Count: 0
+Unique values: 1
+Mode: None (19009)
+Top 5 values:
+shape: (1, 2)
+┌────────────┬───────┐
+│ Sponsor Id ┆ len   │
+│ ---        ┆ ---   │
+│ str        ┆ u32   │
+╞════════════╪═══════╡
+│ null       ┆ 19009 │
+└────────────┴───────┘
+
+Column: Sponsor Name
+Count: 0
+Unique values: 1
+Mode: None (19009)
+Top 5 values:
+shape: (1, 2)
+┌──────────────┬───────┐
+│ Sponsor Name ┆ len   │
+│ ---          ┆ ---   │
+│ str          ┆ u32   │
+╞══════════════╪═══════╡
+│ null         ┆ 19009 │
+└──────────────┴───────┘
+
+Column: Sponsor Category
+Count: 0
+Unique values: 1
+Mode: None (19009)
+Top 5 values:
+shape: (1, 2)
+┌──────────────────┬───────┐
+│ Sponsor Category ┆ len   │
+│ ---              ┆ ---   │
+│ str              ┆ u32   │
+╞══════════════════╪═══════╡
+│ null             ┆ 19009 │
+└──────────────────┴───────┘
+
+Column: illuminating_scored_messageelection_integrity_Truth_illuminating
+Count: 0
+Unique values: 1
+Mode: None (19009)
+Top 5 values:
+shape: (1, 2)
+┌─────────────────────────────────┬───────┐
+│ illuminating_scored_messageele… ┆ len   │
+│ ---                             ┆ ---   │
+│ str                             ┆ u32   │
+╞═════════════════════════════════╪═══════╡
+│ null                            ┆ 19009 │
+└─────────────────────────────────┴───────┘
+
+Grouped analysis by ['page_id'] skipped. Missing columns: ['page_id']
+
+Grouped analysis by ['page_id', 'ad_id'] skipped. Missing columns: ['page_id', 'ad_id']

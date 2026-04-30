@@ -1,0 +1,400 @@
+Polars Descriptive Statistics
+Dataset: 2024_fb_ads_president_scored_anon.csv
+
+Dataset-Level Analysis
+======================
+Total rows: 246745
+Total columns: 41
+
+Data Types
+page_id: String
+ad_id: String
+ad_creation_time: String
+bylines: String
+currency: String
+delivery_by_region: String
+demographic_distribution: String
+estimated_audience_size: Int64
+estimated_impressions: Int64
+estimated_spend: Int64
+publisher_platforms: String
+illuminating_scored_message: String
+illuminating_mentions: String
+scam_illuminating: Int64
+election_integrity_Truth_illuminating: Int64
+advocacy_msg_type_illuminating: Int64
+issue_msg_type_illuminating: Int64
+attack_msg_type_illuminating: Int64
+image_msg_type_illuminating: Int64
+cta_msg_type_illuminating: Int64
+engagement_cta_subtype_illuminating: Int64
+fundraising_cta_subtype_illuminating: Int64
+voting_cta_subtype_illuminating: Int64
+covid_topic_illuminating: Int64
+economy_topic_illuminating: Int64
+education_topic_illuminating: Int64
+environment_topic_illuminating: Int64
+foreign_policy_topic_illuminating: Int64
+governance_topic_illuminating: Int64
+health_topic_illuminating: Int64
+immigration_topic_illuminating: Int64
+lgbtq_issues_topic_illuminating: Int64
+military_topic_illuminating: Int64
+race_and_ethnicity_topic_illuminating: Int64
+safety_topic_illuminating: Int64
+social_and_cultural_topic_illuminating: Int64
+technology_and_privacy_topic_illuminating: Int64
+womens_issue_topic_illuminating: Int64
+incivility_illuminating: Int64
+freefair_illuminating: Int64
+fraud_illuminating: Int64
+
+Missing Values
+page_id: 0 (0.00%)
+ad_id: 0 (0.00%)
+ad_creation_time: 0 (0.00%)
+bylines: 1009 (0.41%)
+currency: 0 (0.00%)
+delivery_by_region: 0 (0.00%)
+demographic_distribution: 0 (0.00%)
+estimated_audience_size: 0 (0.00%)
+estimated_impressions: 0 (0.00%)
+estimated_spend: 0 (0.00%)
+publisher_platforms: 0 (0.00%)
+illuminating_scored_message: 0 (0.00%)
+illuminating_mentions: 0 (0.00%)
+scam_illuminating: 0 (0.00%)
+election_integrity_Truth_illuminating: 0 (0.00%)
+advocacy_msg_type_illuminating: 0 (0.00%)
+issue_msg_type_illuminating: 0 (0.00%)
+attack_msg_type_illuminating: 0 (0.00%)
+image_msg_type_illuminating: 0 (0.00%)
+cta_msg_type_illuminating: 0 (0.00%)
+engagement_cta_subtype_illuminating: 0 (0.00%)
+fundraising_cta_subtype_illuminating: 0 (0.00%)
+voting_cta_subtype_illuminating: 0 (0.00%)
+covid_topic_illuminating: 0 (0.00%)
+economy_topic_illuminating: 0 (0.00%)
+education_topic_illuminating: 0 (0.00%)
+environment_topic_illuminating: 0 (0.00%)
+foreign_policy_topic_illuminating: 0 (0.00%)
+governance_topic_illuminating: 0 (0.00%)
+health_topic_illuminating: 0 (0.00%)
+immigration_topic_illuminating: 0 (0.00%)
+lgbtq_issues_topic_illuminating: 0 (0.00%)
+military_topic_illuminating: 0 (0.00%)
+race_and_ethnicity_topic_illuminating: 0 (0.00%)
+safety_topic_illuminating: 0 (0.00%)
+social_and_cultural_topic_illuminating: 0 (0.00%)
+technology_and_privacy_topic_illuminating: 0 (0.00%)
+womens_issue_topic_illuminating: 0 (0.00%)
+incivility_illuminating: 0 (0.00%)
+freefair_illuminating: 0 (0.00%)
+fraud_illuminating: 0 (0.00%)
+
+Numeric Summary
+shape: (9, 32)
+┌────────────┬───────────────────┬───────────────────┬─────────────────┬───┬───────────────────┬───────────────────┬───────────────────┬──────────────────┐
+│ statistic  ┆ estimated_audienc ┆ estimated_impress ┆ estimated_spend ┆ … ┆ womens_issue_topi ┆ incivility_illumi ┆ freefair_illumina ┆ fraud_illuminati │
+│ ---        ┆ e_size            ┆ ions              ┆ ---             ┆   ┆ c_illuminatin…    ┆ nating            ┆ ting              ┆ ng               │
+│ str        ┆ ---               ┆ ---               ┆ f64             ┆   ┆ ---               ┆ ---               ┆ ---               ┆ ---              │
+│            ┆ f64               ┆ f64               ┆                 ┆   ┆ f64               ┆ f64               ┆ f64               ┆ f64              │
+╞════════════╪═══════════════════╪═══════════════════╪═════════════════╪═══╪═══════════════════╪═══════════════════╪═══════════════════╪══════════════════╡
+│ count      ┆ 246745.0          ┆ 246745.0          ┆ 246745.0        ┆ … ┆ 246745.0          ┆ 246745.0          ┆ 246745.0          ┆ 246745.0         │
+│ null_count ┆ 0.0               ┆ 0.0               ┆ 0.0             ┆ … ┆ 0.0               ┆ 0.0               ┆ 0.0               ┆ 0.0              │
+│ mean       ┆ 556462.855969     ┆ 45601.525952      ┆ 1061.291434     ┆ … ┆ 0.080909          ┆ 0.187526          ┆ 0.006416          ┆ 0.002638         │
+│ std        ┆ 409864.758823     ┆ 136790.769901     ┆ 4992.560749     ┆ … ┆ 0.272697          ┆ 0.390334          ┆ 0.07984           ┆ 0.051297         │
+│ min        ┆ 0.0               ┆ 499.0             ┆ 49.0            ┆ … ┆ 0.0               ┆ 0.0               ┆ 0.0               ┆ 0.0              │
+│ 25%        ┆ 75000.0           ┆ 499.0             ┆ 49.0            ┆ … ┆ 0.0               ┆ 0.0               ┆ 0.0               ┆ 0.0              │
+│ 50%        ┆ 300000.0          ┆ 3499.0            ┆ 49.0            ┆ … ┆ 0.0               ┆ 0.0               ┆ 0.0               ┆ 0.0              │
+│ 75%        ┆ 1.000001e6        ┆ 22499.0           ┆ 449.0           ┆ … ┆ 0.0               ┆ 0.0               ┆ 0.0               ┆ 0.0              │
+│ max        ┆ 1.000001e6        ┆ 1e6               ┆ 474999.0        ┆ … ┆ 1.0               ┆ 1.0               ┆ 1.0               ┆ 1.0              │
+└────────────┴───────────────────┴───────────────────┴─────────────────┴───┴───────────────────┴───────────────────┴───────────────────┴──────────────────┘
+
+Categorical Details
+
+Column: page_id
+Count: 246745
+Unique values: 4475
+Mode: 4d66f5853f0365dba032a87704a634f023d15babde973bb7a284ed8cd2707b2d (55503)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬───────┐
+│ page_id                         ┆ len   │
+│ ---                             ┆ ---   │
+│ str                             ┆ u32   │
+╞═════════════════════════════════╪═══════╡
+│ 4d66f5853f0365dba032a87704a634… ┆ 55503 │
+│ e3342051b60393770363ffc02946a0… ┆ 23988 │
+│ 4ade404186269ec62d2dd7d9e0ed5f… ┆ 14822 │
+│ 330b2f35ded2161e63fbb2b5c5bdae… ┆ 10461 │
+│ ec8ac6dc1cddc49972de2c31b62343… ┆ 9851  │
+└─────────────────────────────────┴───────┘
+
+Column: ad_id
+Count: 246745
+Unique values: 246745
+Mode: 757e1374dfe83892effb6a5b7b5aa973ea7af97ced4258f7a5ab95284599ef87 (1)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬─────┐
+│ ad_id                           ┆ len │
+│ ---                             ┆ --- │
+│ str                             ┆ u32 │
+╞═════════════════════════════════╪═════╡
+│ 757e1374dfe83892effb6a5b7b5aa9… ┆ 1   │
+│ 77dc676c71665fae67991ed461e2d6… ┆ 1   │
+│ 7b056bae6bf3ed1576c35887cbb405… ┆ 1   │
+│ eca37a3adade8c49fab5a5efcf65ad… ┆ 1   │
+│ d4309d5cff59953f9e8eb1f3d60ffd… ┆ 1   │
+└─────────────────────────────────┴─────┘
+
+Column: ad_creation_time
+Count: 246745
+Unique values: 547
+Mode: 2024-10-27 (8619)
+Top 5 values:
+shape: (5, 2)
+┌──────────────────┬──────┐
+│ ad_creation_time ┆ len  │
+│ ---              ┆ ---  │
+│ str              ┆ u32  │
+╞══════════════════╪══════╡
+│ 2024-10-27       ┆ 8619 │
+│ 2024-10-28       ┆ 7356 │
+│ 2024-10-26       ┆ 6414 │
+│ 2024-10-23       ┆ 5021 │
+│ 2024-10-25       ┆ 4769 │
+└──────────────────┴──────┘
+
+Column: bylines
+Count: 245736
+Unique values: 3791
+Mode: HARRIS FOR PRESIDENT (49788)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬───────┐
+│ bylines                         ┆ len   │
+│ ---                             ┆ ---   │
+│ str                             ┆ u32   │
+╞═════════════════════════════════╪═══════╡
+│ HARRIS FOR PRESIDENT            ┆ 49788 │
+│ HARRIS VICTORY FUND             ┆ 32612 │
+│ BIDEN VICTORY FUND              ┆ 15539 │
+│ DONALD J. TRUMP FOR PRESIDENT … ┆ 15112 │
+│ Trump National Committee JFC    ┆ 7279  │
+└─────────────────────────────────┴───────┘
+
+Column: currency
+Count: 246745
+Unique values: 18
+Mode: USD (246599)
+Top 5 values:
+shape: (5, 2)
+┌──────────┬────────┐
+│ currency ┆ len    │
+│ ---      ┆ ---    │
+│ str      ┆ u32    │
+╞══════════╪════════╡
+│ USD      ┆ 246599 │
+│ INR      ┆ 63     │
+│ GBP      ┆ 17     │
+│ EUR      ┆ 11     │
+│ EGP      ┆ 8      │
+└──────────┴────────┘
+
+Column: delivery_by_region
+Count: 246745
+Unique values: 141122
+Mode: {} (30989)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬───────┐
+│ delivery_by_region              ┆ len   │
+│ ---                             ┆ ---   │
+│ str                             ┆ u32   │
+╞═════════════════════════════════╪═══════╡
+│ {}                              ┆ 30989 │
+│ {'Georgia': {'spend': 49, 'imp… ┆ 2307  │
+│ {'Arizona': {'spend': 49, 'imp… ┆ 2020  │
+│ {'Pennsylvania': {'spend': 49,… ┆ 1912  │
+│ {'Nevada': {'spend': 49, 'impr… ┆ 1870  │
+└─────────────────────────────────┴───────┘
+
+Column: demographic_distribution
+Count: 246745
+Unique values: 215622
+Mode: {} (30989)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬───────┐
+│ demographic_distribution        ┆ len   │
+│ ---                             ┆ ---   │
+│ str                             ┆ u32   │
+╞═════════════════════════════════╪═══════╡
+│ {}                              ┆ 30989 │
+│ {'female_65+': {'spend': 49, '… ┆ 44    │
+│ {'male_65+': {'spend': 49, 'im… ┆ 24    │
+│ {'female_65+': {'spend': 49, '… ┆ 13    │
+│ {'female_65+': {'spend': 49, '… ┆ 12    │
+└─────────────────────────────────┴───────┘
+
+Column: publisher_platforms
+Count: 246745
+Unique values: 9
+Mode: ['facebook', 'instagram'] (214434)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬────────┐
+│ publisher_platforms             ┆ len    │
+│ ---                             ┆ ---    │
+│ str                             ┆ u32    │
+╞═════════════════════════════════╪════════╡
+│ ['facebook', 'instagram']       ┆ 214434 │
+│ ['facebook']                    ┆ 23259  │
+│ ['instagram']                   ┆ 8395   │
+│ ['facebook', 'instagram', 'aud… ┆ 459    │
+│ ['facebook', 'instagram', 'aud… ┆ 79     │
+└─────────────────────────────────┴────────┘
+
+Column: illuminating_scored_message
+Count: 246745
+Unique values: 26338
+Mode: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (5972)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬──────┐
+│ illuminating_scored_message     ┆ len  │
+│ ---                             ┆ ---  │
+│ str                             ┆ u32  │
+╞═════════════════════════════════╪══════╡
+│ e3b0c44298fc1c149afbf4c8996fb9… ┆ 5972 │
+│ 82459467ad44f717f2089911f5210c… ┆ 1887 │
+│ 3b1d236346df93fd259a23d523f6de… ┆ 1352 │
+│ 7e119dac6ca701d8070d0ca8c5b480… ┆ 1341 │
+│ 8e1144f0b13549c2652e19f6dd1ae5… ┆ 1172 │
+└─────────────────────────────────┴──────┘
+
+Column: illuminating_mentions
+Count: 246745
+Unique values: 278
+Mode: [] (73205)
+Top 5 values:
+shape: (5, 2)
+┌───────────────────────┬───────┐
+│ illuminating_mentions ┆ len   │
+│ ---                   ┆ ---   │
+│ str                   ┆ u32   │
+╞═══════════════════════╪═══════╡
+│ []                    ┆ 73205 │
+│ ['Donald Trump']      ┆ 53182 │
+│ ['Kamala Harris']     ┆ 31019 │
+│ ['President Trump']   ┆ 14580 │
+│ ['Joe Biden']         ┆ 14059 │
+└───────────────────────┴───────┘
+
+Grouped Analysis by page_id
+===========================
+Number of groups: 4475
+
+Top 10 groups by row count
+shape: (10, 2)
+┌─────────────────────────────────┬───────┐
+│ page_id                         ┆ len   │
+│ ---                             ┆ ---   │
+│ str                             ┆ u32   │
+╞═════════════════════════════════╪═══════╡
+│ 4d66f5853f0365dba032a87704a634… ┆ 55503 │
+│ e3342051b60393770363ffc02946a0… ┆ 23988 │
+│ 4ade404186269ec62d2dd7d9e0ed5f… ┆ 14822 │
+│ 330b2f35ded2161e63fbb2b5c5bdae… ┆ 10461 │
+│ ec8ac6dc1cddc49972de2c31b62343… ┆ 9851  │
+│ e3ee066f4a12968ba94847059a03c3… ┆ 6581  │
+│ c5728dbf6f860c0fe9722cb42f5273… ┆ 3625  │
+│ 19ab0dfc0ac8cd43df84a6ccffad5c… ┆ 3186  │
+│ 53a74049e9ff3c4276f15cb0dc6d35… ┆ 2814  │
+│ 8b7ed6251d2f780296c0933fbe3f34… ┆ 2766  │
+└─────────────────────────────────┴───────┘
+
+Grouped Numeric Summary: First 10 Groups
+shape: (10, 187)
+┌──────────────────┬──────────────────┬──────────────────┬──────────────────┬───┬──────────────────┬──────────────────┬─────────────────┬─────────────────┐
+│ page_id          ┆ estimated_audien ┆ estimated_audien ┆ estimated_audien ┆ … ┆ fraud_illuminati ┆ fraud_illuminati ┆ fraud_illuminat ┆ fraud_illuminat │
+│ ---              ┆ ce_size_count    ┆ ce_size_mean     ┆ ce_size_min      ┆   ┆ ng_min           ┆ ng_max           ┆ ing_median      ┆ ing_std         │
+│ str              ┆ ---              ┆ ---              ┆ ---              ┆   ┆ ---              ┆ ---              ┆ ---             ┆ ---             │
+│                  ┆ u32              ┆ f64              ┆ i64              ┆   ┆ i64              ┆ i64              ┆ f64             ┆ f64             │
+╞══════════════════╪══════════════════╪══════════════════╪══════════════════╪═══╪══════════════════╪══════════════════╪═════════════════╪═════════════════╡
+│ f1e31b4d74145cc9 ┆ 1                ┆ 300000.0         ┆ 300000           ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 97143d0fc8a899…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 6276858b3950764e ┆ 1                ┆ 300000.0         ┆ 300000           ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ c9a3ca18748667…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 0636d40807f58c0e ┆ 1                ┆ 300000.0         ┆ 300000           ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 0caea80e8d5008…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 18551b142ba2d2bf ┆ 5                ┆ 174000.0         ┆ 30000            ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 3cb0bfc72c4ed1…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ c06f9eba50ae24a2 ┆ 2                ┆ 1.000001e6       ┆ 1000001          ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 9c64b54c4d0198…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ c4614a5d81c2da43 ┆ 12               ┆ 1.000001e6       ┆ 1000001          ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ df04adbc92d05b…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 740d1814882a1fd0 ┆ 11               ┆ 445454.636364    ┆ 300000           ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ aed6c4a7f85bee…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 11bcf6a4f9659155 ┆ 4                ┆ 825000.75        ┆ 300000           ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 73956c85fbbb67…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ aea6f655f9ae971c ┆ 2                ┆ 412500.0         ┆ 75000            ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 99cd21084d405c…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 6da98616ef9a1d0c ┆ 7                ┆ 700000.571429    ┆ 300000           ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ aef436c0c49114…  ┆                  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+└──────────────────┴──────────────────┴──────────────────┴──────────────────┴───┴──────────────────┴──────────────────┴─────────────────┴─────────────────┘
+
+Grouped Analysis by page_id, ad_id
+==================================
+Number of groups: 246745
+
+Top 10 groups by row count
+shape: (10, 3)
+┌─────────────────────────────────┬─────────────────────────────────┬─────┐
+│ page_id                         ┆ ad_id                           ┆ len │
+│ ---                             ┆ ---                             ┆ --- │
+│ str                             ┆ str                             ┆ u32 │
+╞═════════════════════════════════╪═════════════════════════════════╪═════╡
+│ e3342051b60393770363ffc02946a0… ┆ c35777755aba8ec25af2c247cc1bcb… ┆ 1   │
+│ c4b4fe48a93e2bd79f60b7284a179a… ┆ 1f7863f1aee4b37e3e2a73f4caa01e… ┆ 1   │
+│ 4d66f5853f0365dba032a87704a634… ┆ 64e313c43ffbb89af4f9ee83478216… ┆ 1   │
+│ 330b2f35ded2161e63fbb2b5c5bdae… ┆ 0df0f5719c3c4c6fd13fdd50655eb8… ┆ 1   │
+│ 7619e79d8229b8659423500c1c1517… ┆ 00e49e933982b3841ede7d1025548c… ┆ 1   │
+│ ec8ac6dc1cddc49972de2c31b62343… ┆ f1d9e8df05048d79caab5f7c398aa7… ┆ 1   │
+│ a5d4180d3b85b15658e85958d13cce… ┆ f3b3ee73b86fec2818e9942b5d5066… ┆ 1   │
+│ daf9cb9f4f51de5d9a3347a626c592… ┆ 8fbcd57010eaecc7317fb50c136a3d… ┆ 1   │
+│ 330b2f35ded2161e63fbb2b5c5bdae… ┆ 68984b9bab579ac874a4af7edd3e71… ┆ 1   │
+│ 330b2f35ded2161e63fbb2b5c5bdae… ┆ 038875b954e84115411764f851cfd0… ┆ 1   │
+└─────────────────────────────────┴─────────────────────────────────┴─────┘
+
+Grouped Numeric Summary: First 10 Groups
+shape: (10, 188)
+┌──────────────────┬──────────────────┬──────────────────┬──────────────────┬───┬──────────────────┬──────────────────┬─────────────────┬─────────────────┐
+│ page_id          ┆ ad_id            ┆ estimated_audien ┆ estimated_audien ┆ … ┆ fraud_illuminati ┆ fraud_illuminati ┆ fraud_illuminat ┆ fraud_illuminat │
+│ ---              ┆ ---              ┆ ce_size_count    ┆ ce_size_mean     ┆   ┆ ng_min           ┆ ng_max           ┆ ing_median      ┆ ing_std         │
+│ str              ┆ str              ┆ ---              ┆ ---              ┆   ┆ ---              ┆ ---              ┆ ---             ┆ ---             │
+│                  ┆                  ┆ u32              ┆ f64              ┆   ┆ i64              ┆ i64              ┆ f64             ┆ f64             │
+╞══════════════════╪══════════════════╪══════════════════╪══════════════════╪═══╪══════════════════╪══════════════════╪═════════════════╪═════════════════╡
+│ 097a7345c4fe4152 ┆ 8ea04f35fecf6099 ┆ 1                ┆ 1.000001e6       ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 966423ba8303aa…  ┆ bd98273c2a3856…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 58732f54caa37f34 ┆ a600475ea57f0cd0 ┆ 1                ┆ 300000.0         ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 534a227ec7cb6b…  ┆ 79de5618bbae0b…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 4d66f5853f0365db ┆ 99fb84896ebe715b ┆ 1                ┆ 7500.0           ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ a032a87704a634…  ┆ 4cdf99f69aa3a9…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ ec8ac6dc1cddc499 ┆ 9c75691688d8fffb ┆ 1                ┆ 1.000001e6       ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 72de2c31b62343…  ┆ 1dadee25cdaab9…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 4724acd1403684e0 ┆ d8ccae09e56663af ┆ 1                ┆ 300000.0         ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ d5c6bf162777a1…  ┆ c022c483608b19…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 4d66f5853f0365db ┆ b316ff3b8e0c00dc ┆ 1                ┆ 75000.0          ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ a032a87704a634…  ┆ cac258a609d445…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 4d66f5853f0365db ┆ 9f797d35ba82284e ┆ 1                ┆ 75000.0          ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ a032a87704a634…  ┆ 2420eb36bfb3b1…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ e3342051b6039377 ┆ 338b4df2d1c82a61 ┆ 1                ┆ 75000.0          ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 0363ffc02946a0…  ┆ e771e4145f94fb…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ b6035f39bf08d191 ┆ f04485c8ee8e8972 ┆ 1                ┆ 75000.0          ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 6d0ee53f495e77…  ┆ 02317a96ec309c…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+│ 4ade404186269ec6 ┆ 334d74be07c0b0ad ┆ 1                ┆ 750000.0         ┆ … ┆ 0                ┆ 0                ┆ 0.0             ┆ 0.0             │
+│ 2d2dd7d9e0ed5f…  ┆ 754546795d59c0…  ┆                  ┆                  ┆   ┆                  ┆                  ┆                 ┆                 │
+└──────────────────┴──────────────────┴──────────────────┴──────────────────┴───┴──────────────────┴──────────────────┴─────────────────┴─────────────────┘

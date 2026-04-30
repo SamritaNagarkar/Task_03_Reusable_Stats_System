@@ -1,0 +1,314 @@
+Polars Descriptive Statistics
+Dataset: 2024_tw_posts_president_scored_anon.csv
+
+Dataset-Level Analysis
+======================
+Total rows: 27304
+Total columns: 47
+
+Data Types
+id: String
+url: String
+source: String
+retweetCount: Int64
+replyCount: Int64
+likeCount: Int64
+quoteCount: Int64
+viewCount: Int64
+createdAt: String
+lang: String
+bookmarkCount: Int64
+isReply: Boolean
+isRetweet: Boolean
+isQuote: Boolean
+isConversationControlled: Boolean
+quoteId: Float64
+inReplyToId: Float64
+month_year: String
+illuminating_scored_message: String
+election_integrity_Truth_illuminating: Float64
+advocacy_msg_type_illuminating: Float64
+issue_msg_type_illuminating: Float64
+attack_msg_type_illuminating: Float64
+image_msg_type_illuminating: Float64
+cta_msg_type_illuminating: Float64
+engagement_cta_subtype_illuminating: Float64
+fundraising_cta_subtype_illuminating: Float64
+voting_cta_subtype_illuminating: Float64
+covid_topic_illuminating: Float64
+economy_topic_illuminating: Float64
+education_topic_illuminating: Float64
+environment_topic_illuminating: Float64
+foreign_policy_topic_illuminating: Float64
+governance_topic_illuminating: Float64
+health_topic_illuminating: Float64
+immigration_topic_illuminating: Float64
+lgbtq_issues_topic_illuminating: Float64
+military_topic_illuminating: Float64
+race_and_ethnicity_topic_illuminating: Float64
+safety_topic_illuminating: Float64
+social_and_cultural_topic_illuminating: Float64
+technology_and_privacy_topic_illuminating: Float64
+womens_issue_topic_illuminating: Float64
+incivility_illuminating: Float64
+scam_illuminating: Float64
+freefair_illuminating: Int64
+fraud_illuminating: Int64
+
+Missing Values
+id: 0 (0.00%)
+url: 0 (0.00%)
+source: 0 (0.00%)
+retweetCount: 0 (0.00%)
+replyCount: 0 (0.00%)
+likeCount: 0 (0.00%)
+quoteCount: 0 (0.00%)
+viewCount: 0 (0.00%)
+createdAt: 0 (0.00%)
+lang: 0 (0.00%)
+bookmarkCount: 0 (0.00%)
+isReply: 0 (0.00%)
+isRetweet: 0 (0.00%)
+isQuote: 0 (0.00%)
+isConversationControlled: 0 (0.00%)
+quoteId: 24017 (87.96%)
+inReplyToId: 23959 (87.75%)
+month_year: 0 (0.00%)
+illuminating_scored_message: 0 (0.00%)
+election_integrity_Truth_illuminating: 1270 (4.65%)
+advocacy_msg_type_illuminating: 1270 (4.65%)
+issue_msg_type_illuminating: 1270 (4.65%)
+attack_msg_type_illuminating: 1270 (4.65%)
+image_msg_type_illuminating: 1270 (4.65%)
+cta_msg_type_illuminating: 1270 (4.65%)
+engagement_cta_subtype_illuminating: 1270 (4.65%)
+fundraising_cta_subtype_illuminating: 1270 (4.65%)
+voting_cta_subtype_illuminating: 1270 (4.65%)
+covid_topic_illuminating: 1270 (4.65%)
+economy_topic_illuminating: 1270 (4.65%)
+education_topic_illuminating: 1270 (4.65%)
+environment_topic_illuminating: 1270 (4.65%)
+foreign_policy_topic_illuminating: 1270 (4.65%)
+governance_topic_illuminating: 1270 (4.65%)
+health_topic_illuminating: 1270 (4.65%)
+immigration_topic_illuminating: 1270 (4.65%)
+lgbtq_issues_topic_illuminating: 1270 (4.65%)
+military_topic_illuminating: 1270 (4.65%)
+race_and_ethnicity_topic_illuminating: 1270 (4.65%)
+safety_topic_illuminating: 1270 (4.65%)
+social_and_cultural_topic_illuminating: 1270 (4.65%)
+technology_and_privacy_topic_illuminating: 1270 (4.65%)
+womens_issue_topic_illuminating: 1270 (4.65%)
+incivility_illuminating: 1270 (4.65%)
+scam_illuminating: 1270 (4.65%)
+freefair_illuminating: 0 (0.00%)
+fraud_illuminating: 0 (0.00%)
+
+Numeric Summary
+shape: (9, 37)
+┌────────────┬──────────────┬─────────────┬──────────────┬───┬─────────────────────────┬───────────────────┬───────────────────────┬────────────────────┐
+│ statistic  ┆ retweetCount ┆ replyCount  ┆ likeCount    ┆ … ┆ incivility_illuminating ┆ scam_illuminating ┆ freefair_illuminating ┆ fraud_illuminating │
+│ ---        ┆ ---          ┆ ---         ┆ ---          ┆   ┆ ---                     ┆ ---               ┆ ---                   ┆ ---                │
+│ str        ┆ f64          ┆ f64         ┆ f64          ┆   ┆ f64                     ┆ f64               ┆ f64                   ┆ f64                │
+╞════════════╪══════════════╪═════════════╪══════════════╪═══╪═════════════════════════╪═══════════════════╪═══════════════════════╪════════════════════╡
+│ count      ┆ 27304.0      ┆ 27304.0     ┆ 27304.0      ┆ … ┆ 26034.0                 ┆ 26034.0           ┆ 27304.0               ┆ 27304.0            │
+│ null_count ┆ 0.0          ┆ 0.0         ┆ 0.0          ┆ … ┆ 1270.0                  ┆ 1270.0            ┆ 0.0                   ┆ 0.0                │
+│ mean       ┆ 1322.055193  ┆ 1063.785013 ┆ 6913.692829  ┆ … ┆ 0.178574                ┆ 0.012368          ┆ 0.001428              ┆ 0.002747           │
+│ std        ┆ 3405.00424   ┆ 3174.981654 ┆ 21590.307989 ┆ … ┆ 0.383003                ┆ 0.110526          ┆ 0.037767              ┆ 0.052339           │
+│ min        ┆ 0.0          ┆ 0.0         ┆ 0.0          ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ 25%        ┆ 84.0         ┆ 43.0        ┆ 393.0        ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ 50%        ┆ 333.0        ┆ 131.0       ┆ 1406.0       ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ 75%        ┆ 1071.0       ┆ 501.0       ┆ 5010.0       ┆ … ┆ 0.0                     ┆ 0.0               ┆ 0.0                   ┆ 0.0                │
+│ max        ┆ 144615.0     ┆ 121270.0    ┆ 915221.0     ┆ … ┆ 1.0                     ┆ 1.0               ┆ 1.0                   ┆ 1.0                │
+└────────────┴──────────────┴─────────────┴──────────────┴───┴─────────────────────────┴───────────────────┴───────────────────────┴────────────────────┘
+
+Categorical Details
+
+Column: id
+Count: 27304
+Unique values: 27304
+Mode: 276b8c29e29d7b1d46b0a5b7d2247b9b24d75cc3472832bbe07f71e9c88c07d5 (1)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬─────┐
+│ id                              ┆ len │
+│ ---                             ┆ --- │
+│ str                             ┆ u32 │
+╞═════════════════════════════════╪═════╡
+│ 276b8c29e29d7b1d46b0a5b7d2247b… ┆ 1   │
+│ ac596a1daa3bd8a679bb5c9f986401… ┆ 1   │
+│ 3451597eb58b15e8346b1bdde15217… ┆ 1   │
+│ c4c7cea35dfcf569e456b7cec6cdc4… ┆ 1   │
+│ 07d6f38f484c7a2647df6649589c86… ┆ 1   │
+└─────────────────────────────────┴─────┘
+
+Column: url
+Count: 27304
+Unique values: 27304
+Mode: c33f75e919ad8b842773851ab0f9cfe730d1727ca420f19408720041673e69c8 (1)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬─────┐
+│ url                             ┆ len │
+│ ---                             ┆ --- │
+│ str                             ┆ u32 │
+╞═════════════════════════════════╪═════╡
+│ c33f75e919ad8b842773851ab0f9cf… ┆ 1   │
+│ dd19195d029e041274651d498c565c… ┆ 1   │
+│ ab5e36bcb1c38415acc473ec9c3f10… ┆ 1   │
+│ c9dd2ba1592eb860878cca4d36d941… ┆ 1   │
+│ e52b89b6179fea3078a2d85e1a71f9… ┆ 1   │
+└─────────────────────────────────┴─────┘
+
+Column: source
+Count: 27304
+Unique values: 14
+Mode: Twitter Web App (14930)
+Top 5 values:
+shape: (5, 2)
+┌──────────────────────┬───────┐
+│ source               ┆ len   │
+│ ---                  ┆ ---   │
+│ str                  ┆ u32   │
+╞══════════════════════╪═══════╡
+│ Twitter Web App      ┆ 14930 │
+│ Twitter for iPhone   ┆ 8494  │
+│ Sprout Social        ┆ 2933  │
+│ Twitter Media Studio ┆ 499   │
+│ Twitter for iPad     ┆ 266   │
+└──────────────────────┴───────┘
+
+Column: createdAt
+Count: 27304
+Unique values: 27014
+Mode: 2023-10-06 04:55:21 (4)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────┬─────┐
+│ createdAt           ┆ len │
+│ ---                 ┆ --- │
+│ str                 ┆ u32 │
+╞═════════════════════╪═════╡
+│ 2023-10-06 04:55:21 ┆ 4   │
+│ 2024-08-30 03:04:08 ┆ 4   │
+│ 2024-05-28 17:19:24 ┆ 4   │
+│ 2023-09-25 15:22:49 ┆ 3   │
+│ 2024-09-16 21:51:19 ┆ 3   │
+└─────────────────────┴─────┘
+
+Column: lang
+Count: 27304
+Unique values: 12
+Mode: en (27281)
+Top 5 values:
+shape: (5, 2)
+┌──────┬───────┐
+│ lang ┆ len   │
+│ ---  ┆ ---   │
+│ str  ┆ u32   │
+╞══════╪═══════╡
+│ en   ┆ 27281 │
+│ fr   ┆ 6     │
+│ tl   ┆ 4     │
+│ es   ┆ 3     │
+│ da   ┆ 3     │
+└──────┴───────┘
+
+Column: isReply
+Count: 27304
+Unique values: 2
+Mode: False (23930)
+Top 5 values:
+shape: (2, 2)
+┌─────────┬───────┐
+│ isReply ┆ len   │
+│ ---     ┆ ---   │
+│ bool    ┆ u32   │
+╞═════════╪═══════╡
+│ false   ┆ 23930 │
+│ true    ┆ 3374  │
+└─────────┴───────┘
+
+Column: isRetweet
+Count: 27304
+Unique values: 1
+Mode: False (27304)
+Top 5 values:
+shape: (1, 2)
+┌───────────┬───────┐
+│ isRetweet ┆ len   │
+│ ---       ┆ ---   │
+│ bool      ┆ u32   │
+╞═══════════╪═══════╡
+│ false     ┆ 27304 │
+└───────────┴───────┘
+
+Column: isQuote
+Count: 27304
+Unique values: 2
+Mode: False (24064)
+Top 5 values:
+shape: (2, 2)
+┌─────────┬───────┐
+│ isQuote ┆ len   │
+│ ---     ┆ ---   │
+│ bool    ┆ u32   │
+╞═════════╪═══════╡
+│ false   ┆ 24064 │
+│ true    ┆ 3240  │
+└─────────┴───────┘
+
+Column: isConversationControlled
+Count: 27304
+Unique values: 2
+Mode: False (27296)
+Top 5 values:
+shape: (2, 2)
+┌──────────────────────────┬───────┐
+│ isConversationControlled ┆ len   │
+│ ---                      ┆ ---   │
+│ bool                     ┆ u32   │
+╞══════════════════════════╪═══════╡
+│ false                    ┆ 27296 │
+│ true                     ┆ 8     │
+└──────────────────────────┴───────┘
+
+Column: month_year
+Count: 27304
+Unique values: 15
+Mode: 2024-10 (3586)
+Top 5 values:
+shape: (5, 2)
+┌────────────┬──────┐
+│ month_year ┆ len  │
+│ ---        ┆ ---  │
+│ str        ┆ u32  │
+╞════════════╪══════╡
+│ 2024-10    ┆ 3586 │
+│ 2024-09    ┆ 2856 │
+│ 2024-08    ┆ 2647 │
+│ 2023-09    ┆ 2336 │
+│ 2023-11    ┆ 2334 │
+└────────────┴──────┘
+
+Column: illuminating_scored_message
+Count: 27304
+Unique values: 27136
+Mode: 36cb7d55fcf85362ca03f624c2f574f1f55f89db559b17da084df6e643afe5cd (21)
+Top 5 values:
+shape: (5, 2)
+┌─────────────────────────────────┬─────┐
+│ illuminating_scored_message     ┆ len │
+│ ---                             ┆ --- │
+│ str                             ┆ u32 │
+╞═════════════════════════════════╪═════╡
+│ 36cb7d55fcf85362ca03f624c2f574… ┆ 21  │
+│ 1d2cc25fad0d66a295d4fafdd590d7… ┆ 18  │
+│ e85b31153cfcc753f8657eb033c8e8… ┆ 10  │
+│ c3adbeed65888d91e375c51dc9cc93… ┆ 7   │
+│ ddfd87f0087bd4acd65151010df79d… ┆ 4   │
+└─────────────────────────────────┴─────┘
+
+Grouped analysis by ['page_id'] skipped. Missing columns: ['page_id']
+
+Grouped analysis by ['page_id', 'ad_id'] skipped. Missing columns: ['page_id', 'ad_id']
