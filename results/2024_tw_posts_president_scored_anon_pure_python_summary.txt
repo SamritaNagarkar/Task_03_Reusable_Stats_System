@@ -1,0 +1,509 @@
+Pure Python Descriptive Statistics
+Dataset: 2024_tw_posts_president_scored_anon.csv
+
+Dataset-Level Analysis
+======================
+Total rows: 27304
+Total columns: 47
+
+Column Type Inference
+id: categorical
+url: categorical
+source: categorical
+retweetCount: numeric
+replyCount: numeric
+likeCount: numeric
+quoteCount: numeric
+viewCount: numeric
+createdAt: categorical
+lang: categorical
+bookmarkCount: numeric
+isReply: categorical
+isRetweet: categorical
+isQuote: categorical
+isConversationControlled: categorical
+quoteId: numeric
+inReplyToId: numeric
+month_year: categorical
+illuminating_scored_message: categorical
+election_integrity_Truth_illuminating: numeric
+advocacy_msg_type_illuminating: numeric
+issue_msg_type_illuminating: numeric
+attack_msg_type_illuminating: numeric
+image_msg_type_illuminating: numeric
+cta_msg_type_illuminating: numeric
+engagement_cta_subtype_illuminating: numeric
+fundraising_cta_subtype_illuminating: numeric
+voting_cta_subtype_illuminating: numeric
+covid_topic_illuminating: numeric
+economy_topic_illuminating: numeric
+education_topic_illuminating: numeric
+environment_topic_illuminating: numeric
+foreign_policy_topic_illuminating: numeric
+governance_topic_illuminating: numeric
+health_topic_illuminating: numeric
+immigration_topic_illuminating: numeric
+lgbtq_issues_topic_illuminating: numeric
+military_topic_illuminating: numeric
+race_and_ethnicity_topic_illuminating: numeric
+safety_topic_illuminating: numeric
+social_and_cultural_topic_illuminating: numeric
+technology_and_privacy_topic_illuminating: numeric
+womens_issue_topic_illuminating: numeric
+incivility_illuminating: numeric
+scam_illuminating: numeric
+freefair_illuminating: numeric
+fraud_illuminating: numeric
+
+Missing Values
+id: 0
+url: 0
+source: 0
+retweetCount: 0
+replyCount: 0
+likeCount: 0
+quoteCount: 0
+viewCount: 0
+createdAt: 0
+lang: 0
+bookmarkCount: 0
+isReply: 0
+isRetweet: 0
+isQuote: 0
+isConversationControlled: 0
+quoteId: 24017
+inReplyToId: 23959
+month_year: 0
+illuminating_scored_message: 0
+election_integrity_Truth_illuminating: 1270
+advocacy_msg_type_illuminating: 1270
+issue_msg_type_illuminating: 1270
+attack_msg_type_illuminating: 1270
+image_msg_type_illuminating: 1270
+cta_msg_type_illuminating: 1270
+engagement_cta_subtype_illuminating: 1270
+fundraising_cta_subtype_illuminating: 1270
+voting_cta_subtype_illuminating: 1270
+covid_topic_illuminating: 1270
+economy_topic_illuminating: 1270
+education_topic_illuminating: 1270
+environment_topic_illuminating: 1270
+foreign_policy_topic_illuminating: 1270
+governance_topic_illuminating: 1270
+health_topic_illuminating: 1270
+immigration_topic_illuminating: 1270
+lgbtq_issues_topic_illuminating: 1270
+military_topic_illuminating: 1270
+race_and_ethnicity_topic_illuminating: 1270
+safety_topic_illuminating: 1270
+social_and_cultural_topic_illuminating: 1270
+technology_and_privacy_topic_illuminating: 1270
+womens_issue_topic_illuminating: 1270
+incivility_illuminating: 1270
+scam_illuminating: 1270
+freefair_illuminating: 0
+fraud_illuminating: 0
+
+Numeric Column Statistics
+
+retweetCount
+count: 27304
+mean: 1322.0551933782597
+min: 0.0
+max: 144615.0
+median: 333.0
+std_dev: 3404.9418860146225
+
+replyCount
+count: 27304
+mean: 1063.7850131848813
+min: 0.0
+max: 121270.0
+median: 131.0
+std_dev: 3174.9235122787168
+
+likeCount
+count: 27304
+mean: 6913.69282888954
+min: 0.0
+max: 915221.0
+median: 1406.0
+std_dev: 21589.912616632584
+
+quoteCount
+count: 27304
+mean: 128.08156314093173
+min: 0.0
+max: 123320.0
+median: 17.0
+std_dev: 1131.512746792056
+
+viewCount
+count: 27304
+mean: 507084.7318341635
+min: 5.0
+max: 333502775.0
+median: 70942.0
+std_dev: 3212115.163351335
+
+bookmarkCount
+count: 27304
+mean: 136.21352182830356
+min: 0.0
+max: 42693.0
+median: 21.0
+std_dev: 712.5672453544692
+
+quoteId
+count: 3287
+mean: 1.7642983966589504e+18
+min: 7.912639390153769e+17
+max: 1.8535761683325583e+18
+median: 1.756495928737825e+18
+std_dev: 6.8936377884959416e+16
+
+inReplyToId
+count: 3345
+mean: 1.7582857247419999e+18
+min: 1.2400673584227e+18
+max: 1.853530653414859e+18
+median: 1.74664126277265e+18
+std_dev: 4.360544623583901e+16
+
+election_integrity_Truth_illuminating
+count: 26034
+mean: 0.03714373511561804
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.1891139287764887
+
+advocacy_msg_type_illuminating
+count: 26034
+mean: 0.5636859491434278
+min: 0.0
+max: 1.0
+median: 1.0
+std_dev: 0.495927514745553
+
+issue_msg_type_illuminating
+count: 26034
+mean: 0.507682261657832
+min: 0.0
+max: 1.0
+median: 1.0
+std_dev: 0.49994097937238613
+
+attack_msg_type_illuminating
+count: 26034
+mean: 0.3075977567795959
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.4614990539575964
+
+image_msg_type_illuminating
+count: 26034
+mean: 0.22643466236460014
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.4185236027327846
+
+cta_msg_type_illuminating
+count: 26034
+mean: 0.10966428516555274
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.31247084619957916
+
+engagement_cta_subtype_illuminating
+count: 26034
+mean: 0.0669124990397173
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.24987039943133946
+
+fundraising_cta_subtype_illuminating
+count: 26034
+mean: 0.007874318199277867
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.08838729157618978
+
+voting_cta_subtype_illuminating
+count: 26034
+mean: 0.016785741722363065
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.12846781930582143
+
+covid_topic_illuminating
+count: 26034
+mean: 0.0076054390412537455
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.08687690336472358
+
+economy_topic_illuminating
+count: 26034
+mean: 0.16021356687408772
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.3668040074257231
+
+education_topic_illuminating
+count: 26034
+mean: 0.01843742797879696
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.13452690893766805
+
+environment_topic_illuminating
+count: 26034
+mean: 0.028539602058846123
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.1665085378386611
+
+foreign_policy_topic_illuminating
+count: 26034
+mean: 0.042252439118076364
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.2011645359069277
+
+governance_topic_illuminating
+count: 26034
+mean: 0.022969962356917877
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.14980768734026853
+
+health_topic_illuminating
+count: 26034
+mean: 0.05565798571099332
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.2292600583127994
+
+immigration_topic_illuminating
+count: 26034
+mean: 0.06529922409157256
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.2470531024387493
+
+lgbtq_issues_topic_illuminating
+count: 26034
+mean: 0.0030729046631328264
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.05534854939439807
+
+military_topic_illuminating
+count: 26034
+mean: 0.010985634170699855
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.10423507093376684
+
+race_and_ethnicity_topic_illuminating
+count: 26034
+mean: 0.015402934623953292
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.1231490325943469
+
+safety_topic_illuminating
+count: 26034
+mean: 0.03760467081508796
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.19023816532961213
+
+social_and_cultural_topic_illuminating
+count: 26034
+mean: 0.05197050011523392
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.22196749138783
+
+technology_and_privacy_topic_illuminating
+count: 26034
+mean: 0.0020357993393254974
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.04507388224210889
+
+womens_issue_topic_illuminating
+count: 26034
+mean: 0.02331566413152032
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.1509040885384702
+
+incivility_illuminating
+count: 26034
+mean: 0.17857417223630637
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.3829953488574298
+
+scam_illuminating
+count: 26034
+mean: 0.012368441269109626
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.1105235854000503
+
+freefair_illuminating
+count: 27304
+mean: 0.0014283621447406974
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.03776667745942405
+
+fraud_illuminating
+count: 27304
+mean: 0.0027468502783474947
+min: 0.0
+max: 1.0
+median: 0.0
+std_dev: 0.05233837112383072
+
+Categorical Column Statistics
+
+id
+count: 27304
+unique: 27304
+mode: cc46051622b8a9c1b883a3bbf12c640b12ac1cbdc7f48a773b6cc2a65f03aa2d (1)
+top 5 values:
+  cc46051622b8a9c1b883a3bbf12c640b12ac1cbdc7f48a773b6cc2a65f03aa2d: 1
+  0e3db0c35a290c6df3b737d15882846c108cc80a9b7e5ca64a0129d4e3cd3ad7: 1
+  256905919085d2946d5d187abc6cbe81a8abe3384793b362fa6aa4144bf42776: 1
+  a461b32b31e72b222df7fdda0a8e68b0092e31deda33a8652eb443459546a4c4: 1
+  ca2795ec79d62adc1fff06c4d3bc9da0bbc899e32c9b218798ac62a0ceae19dc: 1
+
+url
+count: 27304
+unique: 27304
+mode: f70a206472e9deaf6e313297c1efb891729ced346a0aeb34e16935d78f74b937 (1)
+top 5 values:
+  f70a206472e9deaf6e313297c1efb891729ced346a0aeb34e16935d78f74b937: 1
+  a1962f54943732a0dc006c33b4b6f5764c7085a1282a59439b891ee0eb59a0dc: 1
+  4ddbbdb7f4d8ef62fccf3ed20c993bb665b8620fedb089e81b43c0c7bc0c613e: 1
+  c7e729c427e714baf06d88a2856a1be07d4ff52e1e633412ce15b0160e8f6c38: 1
+  c589bd751d7e1d275901b184087716d3155a582b16430810211e1344d3ad2785: 1
+
+source
+count: 27304
+unique: 14
+mode: Twitter Web App (14930)
+top 5 values:
+  Twitter Web App: 14930
+  Twitter for iPhone: 8494
+  Sprout Social: 2933
+  Twitter Media Studio: 499
+  Twitter for iPad: 266
+
+createdAt
+count: 27304
+unique: 27014
+mode: 2023-10-06 04:55:21 (4)
+top 5 values:
+  2023-10-06 04:55:21: 4
+  2024-05-28 17:19:24: 4
+  2024-08-30 03:04:08: 4
+  2023-09-08 16:19:09: 3
+  2023-09-08 16:19:04: 3
+
+lang
+count: 27304
+unique: 12
+mode: en (27281)
+top 5 values:
+  en: 27281
+  fr: 6
+  tl: 4
+  es: 3
+  da: 3
+
+isReply
+count: 27304
+unique: 2
+mode: False (23930)
+top 5 values:
+  False: 23930
+  True: 3374
+
+isRetweet
+count: 27304
+unique: 1
+mode: False (27304)
+top 5 values:
+  False: 27304
+
+isQuote
+count: 27304
+unique: 2
+mode: False (24064)
+top 5 values:
+  False: 24064
+  True: 3240
+
+isConversationControlled
+count: 27304
+unique: 2
+mode: False (27296)
+top 5 values:
+  False: 27296
+  True: 8
+
+month_year
+count: 27304
+unique: 15
+mode: 2024-10 (3586)
+top 5 values:
+  2024-10: 3586
+  2024-09: 2856
+  2024-08: 2647
+  2023-09: 2336
+  2023-11: 2334
+
+illuminating_scored_message
+count: 27304
+unique: 27136
+mode: 36cb7d55fcf85362ca03f624c2f574f1f55f89db559b17da084df6e643afe5cd (21)
+top 5 values:
+  36cb7d55fcf85362ca03f624c2f574f1f55f89db559b17da084df6e643afe5cd: 21
+  1d2cc25fad0d66a295d4fafdd590d71d0e027a1d2a58cf5db0c58ba09b930e04: 18
+  e85b31153cfcc753f8657eb033c8e8fb03f6da4c384da1d4e563eef696f6e7a0: 10
+  c3adbeed65888d91e375c51dc9cc936d137e35fc360ebed1763b5826903046f9: 7
+  de3c2805b2cea354c20c7fe117fc9c1885c9aea23ca9d1623d93d7c56df7a9bb: 4
+
+Grouped analysis by ['page_id'] skipped. Missing columns: ['page_id']
+
+Grouped analysis by ['page_id', 'ad_id'] skipped. Missing columns: ['page_id', 'ad_id']
