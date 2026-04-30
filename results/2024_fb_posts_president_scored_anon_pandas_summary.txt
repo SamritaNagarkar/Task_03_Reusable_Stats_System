@@ -1,0 +1,300 @@
+Pandas Descriptive Statistics
+Dataset: 2024_fb_posts_president_scored_anon.csv
+
+Dataset-Level Analysis
+======================
+Total rows: 19009
+Total columns: 56
+
+Data Types
+Facebook_Id                                                          object
+post_id                                                              object
+Page Category                                                        object
+Page Admin Top Country                                               object
+Post Created                                                         object
+Post Created Date                                                    object
+Post Created Time                                                    object
+Type                                                                 object
+Total Interactions                                                   object
+Likes                                                                 int64
+Comments                                                              int64
+Shares                                                                int64
+Love                                                                  int64
+Wow                                                                   int64
+Haha                                                                  int64
+Sad                                                                   int64
+Angry                                                                 int64
+Care                                                                  int64
+Video Share Status                                                   object
+Is Video Owner?                                                      object
+Post Views                                                          float64
+Total Views                                                         float64
+Total Views For All Crossposts                                      float64
+Video Length                                                         object
+Sponsor Id                                                          float64
+Sponsor Name                                                        float64
+Sponsor Category                                                    float64
+Overperforming Score                                                float64
+illuminating_scored_messageelection_integrity_Truth_illuminating    float64
+advocacy_msg_type_illuminating                                        int64
+issue_msg_type_illuminating                                           int64
+attack_msg_type_illuminating                                          int64
+image_msg_type_illuminating                                           int64
+cta_msg_type_illuminating                                             int64
+engagement_cta_subtype_illuminating                                   int64
+fundraising_cta_subtype_illuminating                                  int64
+voting_cta_subtype_illuminating                                       int64
+covid_topic_illuminating                                              int64
+economy_topic_illuminating                                            int64
+education_topic_illuminating                                          int64
+environment_topic_illuminating                                        int64
+foreign_policy_topic_illuminating                                     int64
+governance_topic_illuminating                                         int64
+health_topic_illuminating                                             int64
+immigration_topic_illuminating                                        int64
+lgbtq_issues_topic_illuminating                                       int64
+military_topic_illuminating                                           int64
+race_and_ethnicity_topic_illuminating                                 int64
+safety_topic_illuminating                                             int64
+social_and_cultural_topic_illuminating                                int64
+technology_and_privacy_topic_illuminating                             int64
+womens_issue_topic_illuminating                                       int64
+incivility_illuminating                                               int64
+scam_illuminating                                                   float64
+freefair_illuminating                                                 int64
+fraud_illuminating                                                    int64
+dtype: object
+
+Missing Values
+Facebook_Id: 0 (0.00%)
+post_id: 0 (0.00%)
+Page Category: 2472 (13.00%)
+Page Admin Top Country: 2729 (14.36%)
+Post Created: 0 (0.00%)
+Post Created Date: 0 (0.00%)
+Post Created Time: 0 (0.00%)
+Type: 2465 (12.97%)
+Total Interactions: 0 (0.00%)
+Likes: 0 (0.00%)
+Comments: 0 (0.00%)
+Shares: 0 (0.00%)
+Love: 0 (0.00%)
+Wow: 0 (0.00%)
+Haha: 0 (0.00%)
+Sad: 0 (0.00%)
+Angry: 0 (0.00%)
+Care: 0 (0.00%)
+Video Share Status: 15738 (82.79%)
+Is Video Owner?: 2465 (12.97%)
+Post Views: 2465 (12.97%)
+Total Views: 2465 (12.97%)
+Total Views For All Crossposts: 2465 (12.97%)
+Video Length: 15738 (82.79%)
+Sponsor Id: 19009 (100.00%)
+Sponsor Name: 19009 (100.00%)
+Sponsor Category: 19009 (100.00%)
+Overperforming Score: 2465 (12.97%)
+illuminating_scored_messageelection_integrity_Truth_illuminating: 19009 (100.00%)
+advocacy_msg_type_illuminating: 0 (0.00%)
+issue_msg_type_illuminating: 0 (0.00%)
+attack_msg_type_illuminating: 0 (0.00%)
+image_msg_type_illuminating: 0 (0.00%)
+cta_msg_type_illuminating: 0 (0.00%)
+engagement_cta_subtype_illuminating: 0 (0.00%)
+fundraising_cta_subtype_illuminating: 0 (0.00%)
+voting_cta_subtype_illuminating: 0 (0.00%)
+covid_topic_illuminating: 0 (0.00%)
+economy_topic_illuminating: 0 (0.00%)
+education_topic_illuminating: 0 (0.00%)
+environment_topic_illuminating: 0 (0.00%)
+foreign_policy_topic_illuminating: 0 (0.00%)
+governance_topic_illuminating: 0 (0.00%)
+health_topic_illuminating: 0 (0.00%)
+immigration_topic_illuminating: 0 (0.00%)
+lgbtq_issues_topic_illuminating: 0 (0.00%)
+military_topic_illuminating: 0 (0.00%)
+race_and_ethnicity_topic_illuminating: 0 (0.00%)
+safety_topic_illuminating: 0 (0.00%)
+social_and_cultural_topic_illuminating: 0 (0.00%)
+technology_and_privacy_topic_illuminating: 0 (0.00%)
+womens_issue_topic_illuminating: 0 (0.00%)
+incivility_illuminating: 0 (0.00%)
+scam_illuminating: 949 (4.99%)
+freefair_illuminating: 0 (0.00%)
+fraud_illuminating: 0 (0.00%)
+
+Numeric Summary
+               Likes      Comments        Shares           Love  ...  incivility_illuminating  scam_illuminating  freefair_illuminating  fraud_illuminating
+count   19009.000000  19009.000000  19009.000000   19009.000000  ...             19009.000000       18060.000000           19009.000000        19009.000000
+mean     2377.695407    901.583197    320.538955     413.877321  ...                 0.127887           0.020210               0.002841            0.008627
+std     11253.469669   3681.980096   1722.159879    3730.940450  ...                 0.333972           0.140723               0.053224            0.092485
+min         0.000000      0.000000      0.000000       0.000000  ...                 0.000000           0.000000               0.000000            0.000000
+25%        31.000000      8.000000      3.000000       0.000000  ...                 0.000000           0.000000               0.000000            0.000000
+50%       139.000000     48.000000     21.000000       4.000000  ...                 0.000000           0.000000               0.000000            0.000000
+75%       738.000000    354.000000    102.000000      70.000000  ...                 0.000000           0.000000               0.000000            0.000000
+max    351979.000000  93872.000000  76150.000000  244482.000000  ...                 1.000000           1.000000               1.000000            1.000000
+
+[8 rows x 44 columns]
+
+Categorical Summary
+                                              Facebook_Id                                            post_id  ... Is Video Owner? Video Length
+count                                               19009                                              19009  ...           16544         3271
+unique                                                 21                                              19009  ...               3          774
+top     32fc18da91029ff09bf74fe9887eace6b5d2145809d583...  8570b69695e00d8f06b12398ed525497e1712b5369c6fc...  ...               -     00:00:30
+freq                                                 9013                                                  1  ...           13280           83
+
+[4 rows x 12 columns]
+
+Column-Level Categorical Details
+
+Column: Facebook_Id
+Count: 19009
+Unique values: 21
+Mode: 32fc18da91029ff09bf74fe9887eace6b5d2145809d583f696e344530508b064 (9013)
+Top 5 values:
+Facebook_Id
+32fc18da91029ff09bf74fe9887eace6b5d2145809d583f696e344530508b064    9013
+bfe51c6ac2cab17ba5c85883e76f61398031ed57e4cf62d19fd483548ebb904b    1431
+ac24f31c4d4b3d5555065fa9558bdca4ab4b5e1379922875ae9e6e32f1d46d25    1231
+7f5731ac8e6959576e781064b5fa76e059200cdfc3f4e0d7b68bc98792d2cf5b    1158
+a3fa0d15dd83b910295d0b17f9d341e737eddcb8d9b8081758140584c710406e    1074
+Name: count, dtype: int64
+
+Column: post_id
+Count: 19009
+Unique values: 19009
+Mode: 8570b69695e00d8f06b12398ed525497e1712b5369c6fc2138fe98f69811c138 (1)
+Top 5 values:
+post_id
+8570b69695e00d8f06b12398ed525497e1712b5369c6fc2138fe98f69811c138    1
+c94dbf5aeb84cc37a4d35892dc9b2154f6ea86b181e896dfe8dd87c3e34c5558    1
+ab139678dcef59090a9f96b76980050d3a1ea4922a43e1695863ecb00212008f    1
+8c052f4425d993a322b5f79b436674b6eea2a3947c16ea174de4a7e607a8b347    1
+30d7f88441c510ccbab01ea1e25b0faca2eb0caea8591578281a5c9a68cbf8c7    1
+Name: count, dtype: int64
+
+Column: Page Category
+Count: 16537
+Unique values: 6
+Mode: PERSON (9453)
+Top 5 values:
+Page Category
+PERSON                 9453
+ACTOR                  3304
+POLITICIAN             2595
+POLITICAL_CANDIDATE    1161
+ENTREPRENEUR             23
+Name: count, dtype: int64
+
+Column: Page Admin Top Country
+Count: 16280
+Unique values: 1
+Mode: US (16280)
+Top 5 values:
+Page Admin Top Country
+US    16280
+Name: count, dtype: int64
+
+Column: Post Created
+Count: 19009
+Unique values: 18951
+Mode: 2024-09-30T13:47:21.000Z (2)
+Top 5 values:
+Post Created
+2024-09-30T13:47:21.000Z    2
+2024-10-31T16:05:19.000Z    2
+2024-10-30T15:21:40.000Z    2
+2024-10-30T15:44:53.000Z    2
+2024-10-31T19:03:38.000Z    2
+Name: count, dtype: int64
+
+Column: Post Created Date
+Count: 19009
+Unique values: 425
+Mode: 2024-10-31 (103)
+Top 5 values:
+Post Created Date
+2024-10-31    103
+2024-01-10    102
+2024-01-15     96
+2024-01-06     95
+2024-10-30     94
+Name: count, dtype: int64
+
+Column: Post Created Time
+Count: 19009
+Unique values: 16102
+Mode: 17:30:01 (7)
+Top 5 values:
+Post Created Time
+17:30:01    7
+19:42:00    7
+19:30:02    6
+19:30:01    6
+12:00:16    6
+Name: count, dtype: int64
+
+Column: Type
+Count: 16544
+Unique values: 9
+Mode: Link (7404)
+Top 5 values:
+Type
+Link            7404
+Photo           3820
+Native Video    2931
+Status          1387
+YouTube          353
+Name: count, dtype: int64
+
+Column: Total Interactions
+Count: 19009
+Unique values: 5665
+Mode: 15 (115)
+Top 5 values:
+Total Interactions
+15    115
+23    115
+26    113
+36    113
+19    111
+Name: count, dtype: int64
+
+Column: Video Share Status
+Count: 3271
+Unique values: 3
+Mode: owned (3100)
+Top 5 values:
+Video Share Status
+owned        3100
+share          99
+crosspost      72
+Name: count, dtype: int64
+
+Column: Is Video Owner?
+Count: 16544
+Unique values: 3
+Mode: - (13280)
+Top 5 values:
+Is Video Owner?
+-      13280
+Yes     3181
+No        83
+Name: count, dtype: int64
+
+Column: Video Length
+Count: 3271
+Unique values: 774
+Mode: 00:00:30 (83)
+Top 5 values:
+Video Length
+00:00:30    83
+00:01:00    50
+00:00:59    37
+00:00:37    33
+00:00:45    32
+Name: count, dtype: int64
+
+Grouped analysis by ['page_id'] skipped. Missing columns: ['page_id']
+
+Grouped analysis by ['page_id', 'ad_id'] skipped. Missing columns: ['page_id', 'ad_id']

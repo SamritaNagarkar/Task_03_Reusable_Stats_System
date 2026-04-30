@@ -1,0 +1,264 @@
+Pandas Descriptive Statistics
+Dataset: 2024_tw_posts_president_scored_anon.csv
+
+Dataset-Level Analysis
+======================
+Total rows: 27304
+Total columns: 47
+
+Data Types
+id                                            object
+url                                           object
+source                                        object
+retweetCount                                   int64
+replyCount                                     int64
+likeCount                                      int64
+quoteCount                                     int64
+viewCount                                      int64
+createdAt                                     object
+lang                                          object
+bookmarkCount                                  int64
+isReply                                         bool
+isRetweet                                       bool
+isQuote                                         bool
+isConversationControlled                        bool
+quoteId                                      float64
+inReplyToId                                  float64
+month_year                                    object
+illuminating_scored_message                   object
+election_integrity_Truth_illuminating        float64
+advocacy_msg_type_illuminating               float64
+issue_msg_type_illuminating                  float64
+attack_msg_type_illuminating                 float64
+image_msg_type_illuminating                  float64
+cta_msg_type_illuminating                    float64
+engagement_cta_subtype_illuminating          float64
+fundraising_cta_subtype_illuminating         float64
+voting_cta_subtype_illuminating              float64
+covid_topic_illuminating                     float64
+economy_topic_illuminating                   float64
+education_topic_illuminating                 float64
+environment_topic_illuminating               float64
+foreign_policy_topic_illuminating            float64
+governance_topic_illuminating                float64
+health_topic_illuminating                    float64
+immigration_topic_illuminating               float64
+lgbtq_issues_topic_illuminating              float64
+military_topic_illuminating                  float64
+race_and_ethnicity_topic_illuminating        float64
+safety_topic_illuminating                    float64
+social_and_cultural_topic_illuminating       float64
+technology_and_privacy_topic_illuminating    float64
+womens_issue_topic_illuminating              float64
+incivility_illuminating                      float64
+scam_illuminating                            float64
+freefair_illuminating                          int64
+fraud_illuminating                             int64
+dtype: object
+
+Missing Values
+id: 0 (0.00%)
+url: 0 (0.00%)
+source: 0 (0.00%)
+retweetCount: 0 (0.00%)
+replyCount: 0 (0.00%)
+likeCount: 0 (0.00%)
+quoteCount: 0 (0.00%)
+viewCount: 0 (0.00%)
+createdAt: 0 (0.00%)
+lang: 0 (0.00%)
+bookmarkCount: 0 (0.00%)
+isReply: 0 (0.00%)
+isRetweet: 0 (0.00%)
+isQuote: 0 (0.00%)
+isConversationControlled: 0 (0.00%)
+quoteId: 24017 (87.96%)
+inReplyToId: 23959 (87.75%)
+month_year: 0 (0.00%)
+illuminating_scored_message: 0 (0.00%)
+election_integrity_Truth_illuminating: 1270 (4.65%)
+advocacy_msg_type_illuminating: 1270 (4.65%)
+issue_msg_type_illuminating: 1270 (4.65%)
+attack_msg_type_illuminating: 1270 (4.65%)
+image_msg_type_illuminating: 1270 (4.65%)
+cta_msg_type_illuminating: 1270 (4.65%)
+engagement_cta_subtype_illuminating: 1270 (4.65%)
+fundraising_cta_subtype_illuminating: 1270 (4.65%)
+voting_cta_subtype_illuminating: 1270 (4.65%)
+covid_topic_illuminating: 1270 (4.65%)
+economy_topic_illuminating: 1270 (4.65%)
+education_topic_illuminating: 1270 (4.65%)
+environment_topic_illuminating: 1270 (4.65%)
+foreign_policy_topic_illuminating: 1270 (4.65%)
+governance_topic_illuminating: 1270 (4.65%)
+health_topic_illuminating: 1270 (4.65%)
+immigration_topic_illuminating: 1270 (4.65%)
+lgbtq_issues_topic_illuminating: 1270 (4.65%)
+military_topic_illuminating: 1270 (4.65%)
+race_and_ethnicity_topic_illuminating: 1270 (4.65%)
+safety_topic_illuminating: 1270 (4.65%)
+social_and_cultural_topic_illuminating: 1270 (4.65%)
+technology_and_privacy_topic_illuminating: 1270 (4.65%)
+womens_issue_topic_illuminating: 1270 (4.65%)
+incivility_illuminating: 1270 (4.65%)
+scam_illuminating: 1270 (4.65%)
+freefair_illuminating: 0 (0.00%)
+fraud_illuminating: 0 (0.00%)
+
+Numeric Summary
+        retweetCount     replyCount      likeCount     quoteCount  ...  incivility_illuminating  scam_illuminating  freefair_illuminating  fraud_illuminating
+count   27304.000000   27304.000000   27304.000000   27304.000000  ...             26034.000000       26034.000000           27304.000000        27304.000000
+mean     1322.055193    1063.785013    6913.692829     128.081563  ...                 0.178574           0.012368               0.001428            0.002747
+std      3405.004240    3174.981654   21590.307989    1131.533468  ...                 0.383003           0.110526               0.037767            0.052339
+min         0.000000       0.000000       0.000000       0.000000  ...                 0.000000           0.000000               0.000000            0.000000
+25%        84.000000      43.000000     393.000000       5.000000  ...                 0.000000           0.000000               0.000000            0.000000
+50%       333.000000     131.000000    1406.000000      17.000000  ...                 0.000000           0.000000               0.000000            0.000000
+75%      1071.000000     501.250000    5010.000000      69.000000  ...                 0.000000           0.000000               0.000000            0.000000
+max    144615.000000  121270.000000  915221.000000  123320.000000  ...                 1.000000           1.000000               1.000000            1.000000
+
+[8 rows x 36 columns]
+
+Categorical Summary
+                                                       id  ...                        illuminating_scored_message
+count                                               27304  ...                                              27304
+unique                                              27304  ...                                              27136
+top     cc46051622b8a9c1b883a3bbf12c640b12ac1cbdc7f48a...  ...  36cb7d55fcf85362ca03f624c2f574f1f55f89db559b17...
+freq                                                    1  ...                                                 21
+
+[4 rows x 11 columns]
+
+Column-Level Categorical Details
+
+Column: id
+Count: 27304
+Unique values: 27304
+Mode: cc46051622b8a9c1b883a3bbf12c640b12ac1cbdc7f48a773b6cc2a65f03aa2d (1)
+Top 5 values:
+id
+cc46051622b8a9c1b883a3bbf12c640b12ac1cbdc7f48a773b6cc2a65f03aa2d    1
+e4272c39690914de8078c85eb45bbea8517796ee8fb2572007632a0a475136cd    1
+75ef0d9a2893b5e3903d73cf1213d4f10849748195a8f70f16e0d6b375f49def    1
+c14129e391c2622bc89045dca510e70d8ed0061b4e3ccff6a14bef6cc7c5beca    1
+d3fe145d0a003a201b05276b26513626f2a958204024aaa56e0a1d0c623718f3    1
+Name: count, dtype: int64
+
+Column: url
+Count: 27304
+Unique values: 27304
+Mode: f70a206472e9deaf6e313297c1efb891729ced346a0aeb34e16935d78f74b937 (1)
+Top 5 values:
+url
+f70a206472e9deaf6e313297c1efb891729ced346a0aeb34e16935d78f74b937    1
+5e5fc12720329a7fdfee7e59e57971a432565f1d9af04c35d4b1b934cd13d571    1
+70638604f38d8aadb4f22a6cad9a846c5c9970d37702c79ed59f92793dcf6a31    1
+9710c1289ed8942200f01aa1cd49609b48c9b377e10dc1fffce36a1b29bbf60b    1
+9b505dfd0896812c0295aed540bc22bb367bc2b0c1dc955a6ceca6dbcc307c20    1
+Name: count, dtype: int64
+
+Column: source
+Count: 27304
+Unique values: 14
+Mode: Twitter Web App (14930)
+Top 5 values:
+source
+Twitter Web App         14930
+Twitter for iPhone       8494
+Sprout Social            2933
+Twitter Media Studio      499
+Twitter for iPad          266
+Name: count, dtype: int64
+
+Column: createdAt
+Count: 27304
+Unique values: 27014
+Mode: 2023-10-06 04:55:21 (4)
+Top 5 values:
+createdAt
+2023-10-06 04:55:21    4
+2024-05-28 17:19:24    4
+2024-08-30 03:04:08    4
+2023-11-15 18:15:32    3
+2024-09-16 21:47:36    3
+Name: count, dtype: int64
+
+Column: lang
+Count: 27304
+Unique values: 12
+Mode: en (27281)
+Top 5 values:
+lang
+en    27281
+fr        6
+tl        4
+es        3
+da        3
+Name: count, dtype: int64
+
+Column: isReply
+Count: 27304
+Unique values: 2
+Mode: False (23930)
+Top 5 values:
+isReply
+False    23930
+True      3374
+Name: count, dtype: int64
+
+Column: isRetweet
+Count: 27304
+Unique values: 1
+Mode: False (27304)
+Top 5 values:
+isRetweet
+False    27304
+Name: count, dtype: int64
+
+Column: isQuote
+Count: 27304
+Unique values: 2
+Mode: False (24064)
+Top 5 values:
+isQuote
+False    24064
+True      3240
+Name: count, dtype: int64
+
+Column: isConversationControlled
+Count: 27304
+Unique values: 2
+Mode: False (27296)
+Top 5 values:
+isConversationControlled
+False    27296
+True         8
+Name: count, dtype: int64
+
+Column: month_year
+Count: 27304
+Unique values: 15
+Mode: 2024-10 (3586)
+Top 5 values:
+month_year
+2024-10    3586
+2024-09    2856
+2024-08    2647
+2023-09    2336
+2023-11    2334
+Name: count, dtype: int64
+
+Column: illuminating_scored_message
+Count: 27304
+Unique values: 27136
+Mode: 36cb7d55fcf85362ca03f624c2f574f1f55f89db559b17da084df6e643afe5cd (21)
+Top 5 values:
+illuminating_scored_message
+36cb7d55fcf85362ca03f624c2f574f1f55f89db559b17da084df6e643afe5cd    21
+1d2cc25fad0d66a295d4fafdd590d71d0e027a1d2a58cf5db0c58ba09b930e04    18
+e85b31153cfcc753f8657eb033c8e8fb03f6da4c384da1d4e563eef696f6e7a0    10
+c3adbeed65888d91e375c51dc9cc936d137e35fc360ebed1763b5826903046f9     7
+ddfd87f0087bd4acd65151010df79daf45b06fdb3063409fb6f997acc6d7b36f     4
+Name: count, dtype: int64
+
+Grouped analysis by ['page_id'] skipped. Missing columns: ['page_id']
+
+Grouped analysis by ['page_id', 'ad_id'] skipped. Missing columns: ['page_id', 'ad_id']
