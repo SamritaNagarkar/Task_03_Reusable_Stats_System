@@ -1,0 +1,574 @@
+Dataset Inspection Report
+Datasets inspected:
+- 2024_fb_ads_president_scored_anon.csv
+- 2024_fb_posts_president_scored_anon.csv
+- 2024_tw_posts_president_scored_anon.csv
+
+Common Columns across all dataset
+- advocacy_msg_type_illuminating
+- attack_msg_type_illuminating
+- covid_topic_illuminating
+- cta_msg_type_illuminating
+- economy_topic_illuminating
+- education_topic_illuminating
+- engagement_cta_subtype_illuminating
+- environment_topic_illuminating
+- foreign_policy_topic_illuminating
+- fraud_illuminating
+- freefair_illuminating
+- fundraising_cta_subtype_illuminating
+- governance_topic_illuminating
+- health_topic_illuminating
+- image_msg_type_illuminating
+- immigration_topic_illuminating
+- incivility_illuminating
+- issue_msg_type_illuminating
+- lgbtq_issues_topic_illuminating
+- military_topic_illuminating
+- race_and_ethnicity_topic_illuminating
+- safety_topic_illuminating
+- scam_illuminating
+- social_and_cultural_topic_illuminating
+- technology_and_privacy_topic_illuminating
+- voting_cta_subtype_illuminating
+- womens_issue_topic_illuminating
+
+All Unique Column across all dataset
+Total unique columns: 88
+
+
+Dataset: 2024_fb_ads_president_scored_anon.csv
+==============================================
+Rows: 246745
+Columns: 41
+
+Column names
+- page_id
+- ad_id
+- ad_creation_time
+- bylines
+- currency
+- delivery_by_region
+- demographic_distribution
+- estimated_audience_size
+- estimated_impressions
+- estimated_spend
+- publisher_platforms
+- illuminating_scored_message
+- illuminating_mentions
+- scam_illuminating
+- election_integrity_Truth_illuminating
+- advocacy_msg_type_illuminating
+- issue_msg_type_illuminating
+- attack_msg_type_illuminating
+- image_msg_type_illuminating
+- cta_msg_type_illuminating
+- engagement_cta_subtype_illuminating
+- fundraising_cta_subtype_illuminating
+- voting_cta_subtype_illuminating
+- covid_topic_illuminating
+- economy_topic_illuminating
+- education_topic_illuminating
+- environment_topic_illuminating
+- foreign_policy_topic_illuminating
+- governance_topic_illuminating
+- health_topic_illuminating
+- immigration_topic_illuminating
+- lgbtq_issues_topic_illuminating
+- military_topic_illuminating
+- race_and_ethnicity_topic_illuminating
+- safety_topic_illuminating
+- social_and_cultural_topic_illuminating
+- technology_and_privacy_topic_illuminating
+- womens_issue_topic_illuminating
+- incivility_illuminating
+- freefair_illuminating
+- fraud_illuminating
+
+Data Types
+page_id: object
+ad_id: object
+ad_creation_time: object
+bylines: object
+currency: object
+delivery_by_region: object
+demographic_distribution: object
+estimated_audience_size: int64
+estimated_impressions: int64
+estimated_spend: int64
+publisher_platforms: object
+illuminating_scored_message: object
+illuminating_mentions: object
+scam_illuminating: int64
+election_integrity_Truth_illuminating: int64
+advocacy_msg_type_illuminating: int64
+issue_msg_type_illuminating: int64
+attack_msg_type_illuminating: int64
+image_msg_type_illuminating: int64
+cta_msg_type_illuminating: int64
+engagement_cta_subtype_illuminating: int64
+fundraising_cta_subtype_illuminating: int64
+voting_cta_subtype_illuminating: int64
+covid_topic_illuminating: int64
+economy_topic_illuminating: int64
+education_topic_illuminating: int64
+environment_topic_illuminating: int64
+foreign_policy_topic_illuminating: int64
+governance_topic_illuminating: int64
+health_topic_illuminating: int64
+immigration_topic_illuminating: int64
+lgbtq_issues_topic_illuminating: int64
+military_topic_illuminating: int64
+race_and_ethnicity_topic_illuminating: int64
+safety_topic_illuminating: int64
+social_and_cultural_topic_illuminating: int64
+technology_and_privacy_topic_illuminating: int64
+womens_issue_topic_illuminating: int64
+incivility_illuminating: int64
+freefair_illuminating: int64
+fraud_illuminating: int64
+
+Missing Values
+page_id: 0 (0.0%)
+ad_id: 0 (0.0%)
+ad_creation_time: 0 (0.0%)
+bylines: 1009 (0.41%)
+currency: 0 (0.0%)
+delivery_by_region: 0 (0.0%)
+demographic_distribution: 0 (0.0%)
+estimated_audience_size: 0 (0.0%)
+estimated_impressions: 0 (0.0%)
+estimated_spend: 0 (0.0%)
+publisher_platforms: 0 (0.0%)
+illuminating_scored_message: 0 (0.0%)
+illuminating_mentions: 0 (0.0%)
+scam_illuminating: 0 (0.0%)
+election_integrity_Truth_illuminating: 0 (0.0%)
+advocacy_msg_type_illuminating: 0 (0.0%)
+issue_msg_type_illuminating: 0 (0.0%)
+attack_msg_type_illuminating: 0 (0.0%)
+image_msg_type_illuminating: 0 (0.0%)
+cta_msg_type_illuminating: 0 (0.0%)
+engagement_cta_subtype_illuminating: 0 (0.0%)
+fundraising_cta_subtype_illuminating: 0 (0.0%)
+voting_cta_subtype_illuminating: 0 (0.0%)
+covid_topic_illuminating: 0 (0.0%)
+economy_topic_illuminating: 0 (0.0%)
+education_topic_illuminating: 0 (0.0%)
+environment_topic_illuminating: 0 (0.0%)
+foreign_policy_topic_illuminating: 0 (0.0%)
+governance_topic_illuminating: 0 (0.0%)
+health_topic_illuminating: 0 (0.0%)
+immigration_topic_illuminating: 0 (0.0%)
+lgbtq_issues_topic_illuminating: 0 (0.0%)
+military_topic_illuminating: 0 (0.0%)
+race_and_ethnicity_topic_illuminating: 0 (0.0%)
+safety_topic_illuminating: 0 (0.0%)
+social_and_cultural_topic_illuminating: 0 (0.0%)
+technology_and_privacy_topic_illuminating: 0 (0.0%)
+womens_issue_topic_illuminating: 0 (0.0%)
+incivility_illuminating: 0 (0.0%)
+freefair_illuminating: 0 (0.0%)
+fraud_illuminating: 0 (0.0%)
+
+Column unique to thsi dataset compared to ommon set
+- ad_creation_time
+- ad_id
+- bylines
+- currency
+- delivery_by_region
+- demographic_distribution
+- election_integrity_Truth_illuminating
+- estimated_audience_size
+- estimated_impressions
+- estimated_spend
+- illuminating_mentions
+- illuminating_scored_message
+- page_id
+- publisher_platforms
+
+
+Dataset: 2024_fb_posts_president_scored_anon.csv
+================================================
+Rows: 19009
+Columns: 56
+
+Column names
+- Facebook_Id
+- post_id
+- Page Category
+- Page Admin Top Country
+- Post Created
+- Post Created Date
+- Post Created Time
+- Type
+- Total Interactions
+- Likes
+- Comments
+- Shares
+- Love
+- Wow
+- Haha
+- Sad
+- Angry
+- Care
+- Video Share Status
+- Is Video Owner?
+- Post Views
+- Total Views
+- Total Views For All Crossposts
+- Video Length
+- Sponsor Id
+- Sponsor Name
+- Sponsor Category
+- Overperforming Score
+- illuminating_scored_messageelection_integrity_Truth_illuminating
+- advocacy_msg_type_illuminating
+- issue_msg_type_illuminating
+- attack_msg_type_illuminating
+- image_msg_type_illuminating
+- cta_msg_type_illuminating
+- engagement_cta_subtype_illuminating
+- fundraising_cta_subtype_illuminating
+- voting_cta_subtype_illuminating
+- covid_topic_illuminating
+- economy_topic_illuminating
+- education_topic_illuminating
+- environment_topic_illuminating
+- foreign_policy_topic_illuminating
+- governance_topic_illuminating
+- health_topic_illuminating
+- immigration_topic_illuminating
+- lgbtq_issues_topic_illuminating
+- military_topic_illuminating
+- race_and_ethnicity_topic_illuminating
+- safety_topic_illuminating
+- social_and_cultural_topic_illuminating
+- technology_and_privacy_topic_illuminating
+- womens_issue_topic_illuminating
+- incivility_illuminating
+- scam_illuminating
+- freefair_illuminating
+- fraud_illuminating
+
+Data Types
+Facebook_Id: object
+post_id: object
+Page Category: object
+Page Admin Top Country: object
+Post Created: object
+Post Created Date: object
+Post Created Time: object
+Type: object
+Total Interactions: object
+Likes: int64
+Comments: int64
+Shares: int64
+Love: int64
+Wow: int64
+Haha: int64
+Sad: int64
+Angry: int64
+Care: int64
+Video Share Status: object
+Is Video Owner?: object
+Post Views: float64
+Total Views: float64
+Total Views For All Crossposts: float64
+Video Length: object
+Sponsor Id: float64
+Sponsor Name: float64
+Sponsor Category: float64
+Overperforming Score: float64
+illuminating_scored_messageelection_integrity_Truth_illuminating: float64
+advocacy_msg_type_illuminating: int64
+issue_msg_type_illuminating: int64
+attack_msg_type_illuminating: int64
+image_msg_type_illuminating: int64
+cta_msg_type_illuminating: int64
+engagement_cta_subtype_illuminating: int64
+fundraising_cta_subtype_illuminating: int64
+voting_cta_subtype_illuminating: int64
+covid_topic_illuminating: int64
+economy_topic_illuminating: int64
+education_topic_illuminating: int64
+environment_topic_illuminating: int64
+foreign_policy_topic_illuminating: int64
+governance_topic_illuminating: int64
+health_topic_illuminating: int64
+immigration_topic_illuminating: int64
+lgbtq_issues_topic_illuminating: int64
+military_topic_illuminating: int64
+race_and_ethnicity_topic_illuminating: int64
+safety_topic_illuminating: int64
+social_and_cultural_topic_illuminating: int64
+technology_and_privacy_topic_illuminating: int64
+womens_issue_topic_illuminating: int64
+incivility_illuminating: int64
+scam_illuminating: float64
+freefair_illuminating: int64
+fraud_illuminating: int64
+
+Missing Values
+Facebook_Id: 0 (0.0%)
+post_id: 0 (0.0%)
+Page Category: 2472 (13.0%)
+Page Admin Top Country: 2729 (14.36%)
+Post Created: 0 (0.0%)
+Post Created Date: 0 (0.0%)
+Post Created Time: 0 (0.0%)
+Type: 2465 (12.97%)
+Total Interactions: 0 (0.0%)
+Likes: 0 (0.0%)
+Comments: 0 (0.0%)
+Shares: 0 (0.0%)
+Love: 0 (0.0%)
+Wow: 0 (0.0%)
+Haha: 0 (0.0%)
+Sad: 0 (0.0%)
+Angry: 0 (0.0%)
+Care: 0 (0.0%)
+Video Share Status: 15738 (82.79%)
+Is Video Owner?: 2465 (12.97%)
+Post Views: 2465 (12.97%)
+Total Views: 2465 (12.97%)
+Total Views For All Crossposts: 2465 (12.97%)
+Video Length: 15738 (82.79%)
+Sponsor Id: 19009 (100.0%)
+Sponsor Name: 19009 (100.0%)
+Sponsor Category: 19009 (100.0%)
+Overperforming Score: 2465 (12.97%)
+illuminating_scored_messageelection_integrity_Truth_illuminating: 19009 (100.0%)
+advocacy_msg_type_illuminating: 0 (0.0%)
+issue_msg_type_illuminating: 0 (0.0%)
+attack_msg_type_illuminating: 0 (0.0%)
+image_msg_type_illuminating: 0 (0.0%)
+cta_msg_type_illuminating: 0 (0.0%)
+engagement_cta_subtype_illuminating: 0 (0.0%)
+fundraising_cta_subtype_illuminating: 0 (0.0%)
+voting_cta_subtype_illuminating: 0 (0.0%)
+covid_topic_illuminating: 0 (0.0%)
+economy_topic_illuminating: 0 (0.0%)
+education_topic_illuminating: 0 (0.0%)
+environment_topic_illuminating: 0 (0.0%)
+foreign_policy_topic_illuminating: 0 (0.0%)
+governance_topic_illuminating: 0 (0.0%)
+health_topic_illuminating: 0 (0.0%)
+immigration_topic_illuminating: 0 (0.0%)
+lgbtq_issues_topic_illuminating: 0 (0.0%)
+military_topic_illuminating: 0 (0.0%)
+race_and_ethnicity_topic_illuminating: 0 (0.0%)
+safety_topic_illuminating: 0 (0.0%)
+social_and_cultural_topic_illuminating: 0 (0.0%)
+technology_and_privacy_topic_illuminating: 0 (0.0%)
+womens_issue_topic_illuminating: 0 (0.0%)
+incivility_illuminating: 0 (0.0%)
+scam_illuminating: 949 (4.99%)
+freefair_illuminating: 0 (0.0%)
+fraud_illuminating: 0 (0.0%)
+
+Column unique to thsi dataset compared to ommon set
+- Angry
+- Care
+- Comments
+- Facebook_Id
+- Haha
+- Is Video Owner?
+- Likes
+- Love
+- Overperforming Score
+- Page Admin Top Country
+- Page Category
+- Post Created
+- Post Created Date
+- Post Created Time
+- Post Views
+- Sad
+- Shares
+- Sponsor Category
+- Sponsor Id
+- Sponsor Name
+- Total Interactions
+- Total Views
+- Total Views For All Crossposts
+- Type
+- Video Length
+- Video Share Status
+- Wow
+- illuminating_scored_messageelection_integrity_Truth_illuminating
+- post_id
+
+
+Dataset: 2024_tw_posts_president_scored_anon.csv
+================================================
+Rows: 27304
+Columns: 47
+
+Column names
+- id
+- url
+- source
+- retweetCount
+- replyCount
+- likeCount
+- quoteCount
+- viewCount
+- createdAt
+- lang
+- bookmarkCount
+- isReply
+- isRetweet
+- isQuote
+- isConversationControlled
+- quoteId
+- inReplyToId
+- month_year
+- illuminating_scored_message
+- election_integrity_Truth_illuminating
+- advocacy_msg_type_illuminating
+- issue_msg_type_illuminating
+- attack_msg_type_illuminating
+- image_msg_type_illuminating
+- cta_msg_type_illuminating
+- engagement_cta_subtype_illuminating
+- fundraising_cta_subtype_illuminating
+- voting_cta_subtype_illuminating
+- covid_topic_illuminating
+- economy_topic_illuminating
+- education_topic_illuminating
+- environment_topic_illuminating
+- foreign_policy_topic_illuminating
+- governance_topic_illuminating
+- health_topic_illuminating
+- immigration_topic_illuminating
+- lgbtq_issues_topic_illuminating
+- military_topic_illuminating
+- race_and_ethnicity_topic_illuminating
+- safety_topic_illuminating
+- social_and_cultural_topic_illuminating
+- technology_and_privacy_topic_illuminating
+- womens_issue_topic_illuminating
+- incivility_illuminating
+- scam_illuminating
+- freefair_illuminating
+- fraud_illuminating
+
+Data Types
+id: object
+url: object
+source: object
+retweetCount: int64
+replyCount: int64
+likeCount: int64
+quoteCount: int64
+viewCount: int64
+createdAt: object
+lang: object
+bookmarkCount: int64
+isReply: bool
+isRetweet: bool
+isQuote: bool
+isConversationControlled: bool
+quoteId: float64
+inReplyToId: float64
+month_year: object
+illuminating_scored_message: object
+election_integrity_Truth_illuminating: float64
+advocacy_msg_type_illuminating: float64
+issue_msg_type_illuminating: float64
+attack_msg_type_illuminating: float64
+image_msg_type_illuminating: float64
+cta_msg_type_illuminating: float64
+engagement_cta_subtype_illuminating: float64
+fundraising_cta_subtype_illuminating: float64
+voting_cta_subtype_illuminating: float64
+covid_topic_illuminating: float64
+economy_topic_illuminating: float64
+education_topic_illuminating: float64
+environment_topic_illuminating: float64
+foreign_policy_topic_illuminating: float64
+governance_topic_illuminating: float64
+health_topic_illuminating: float64
+immigration_topic_illuminating: float64
+lgbtq_issues_topic_illuminating: float64
+military_topic_illuminating: float64
+race_and_ethnicity_topic_illuminating: float64
+safety_topic_illuminating: float64
+social_and_cultural_topic_illuminating: float64
+technology_and_privacy_topic_illuminating: float64
+womens_issue_topic_illuminating: float64
+incivility_illuminating: float64
+scam_illuminating: float64
+freefair_illuminating: int64
+fraud_illuminating: int64
+
+Missing Values
+id: 0 (0.0%)
+url: 0 (0.0%)
+source: 0 (0.0%)
+retweetCount: 0 (0.0%)
+replyCount: 0 (0.0%)
+likeCount: 0 (0.0%)
+quoteCount: 0 (0.0%)
+viewCount: 0 (0.0%)
+createdAt: 0 (0.0%)
+lang: 0 (0.0%)
+bookmarkCount: 0 (0.0%)
+isReply: 0 (0.0%)
+isRetweet: 0 (0.0%)
+isQuote: 0 (0.0%)
+isConversationControlled: 0 (0.0%)
+quoteId: 24017 (87.96%)
+inReplyToId: 23959 (87.75%)
+month_year: 0 (0.0%)
+illuminating_scored_message: 0 (0.0%)
+election_integrity_Truth_illuminating: 1270 (4.65%)
+advocacy_msg_type_illuminating: 1270 (4.65%)
+issue_msg_type_illuminating: 1270 (4.65%)
+attack_msg_type_illuminating: 1270 (4.65%)
+image_msg_type_illuminating: 1270 (4.65%)
+cta_msg_type_illuminating: 1270 (4.65%)
+engagement_cta_subtype_illuminating: 1270 (4.65%)
+fundraising_cta_subtype_illuminating: 1270 (4.65%)
+voting_cta_subtype_illuminating: 1270 (4.65%)
+covid_topic_illuminating: 1270 (4.65%)
+economy_topic_illuminating: 1270 (4.65%)
+education_topic_illuminating: 1270 (4.65%)
+environment_topic_illuminating: 1270 (4.65%)
+foreign_policy_topic_illuminating: 1270 (4.65%)
+governance_topic_illuminating: 1270 (4.65%)
+health_topic_illuminating: 1270 (4.65%)
+immigration_topic_illuminating: 1270 (4.65%)
+lgbtq_issues_topic_illuminating: 1270 (4.65%)
+military_topic_illuminating: 1270 (4.65%)
+race_and_ethnicity_topic_illuminating: 1270 (4.65%)
+safety_topic_illuminating: 1270 (4.65%)
+social_and_cultural_topic_illuminating: 1270 (4.65%)
+technology_and_privacy_topic_illuminating: 1270 (4.65%)
+womens_issue_topic_illuminating: 1270 (4.65%)
+incivility_illuminating: 1270 (4.65%)
+scam_illuminating: 1270 (4.65%)
+freefair_illuminating: 0 (0.0%)
+fraud_illuminating: 0 (0.0%)
+
+Column unique to thsi dataset compared to ommon set
+- bookmarkCount
+- createdAt
+- election_integrity_Truth_illuminating
+- id
+- illuminating_scored_message
+- inReplyToId
+- isConversationControlled
+- isQuote
+- isReply
+- isRetweet
+- lang
+- likeCount
+- month_year
+- quoteCount
+- quoteId
+- replyCount
+- retweetCount
+- source
+- url
+- viewCount
